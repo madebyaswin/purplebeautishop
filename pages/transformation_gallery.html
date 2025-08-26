@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transformation Gallery - Real Beauty Results | Luxe Beauty Studio</title>
+    <meta name="description" content="Discover stunning before & after transformations from Luxe Beauty Studio. Real results, authentic stories, and expert artistry showcased through our client gallery." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fluxebeaut2997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sanctuary border-b border-secondary-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-2xl text-accent">Luxe Beauty Studio</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-accent font-medium">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-accent font-medium">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-16 bg-gradient-to-br from-surface via-background to-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="font-serif text-4xl md:text-6xl font-semibold text-text-primary mb-6">
+                    Real <span class="text-gradient-luxury">Transformations</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
+                    Witness the confidence-building journeys of our clients through authentic before & after stories
+                </p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="bg-surface rounded-2xl p-6 shadow-sanctuary mb-12">
+                <div class="flex flex-wrap gap-4 items-center justify-center">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.207A1 1 0 013 6.5V4z"/>
+                        </svg>
+                        <span class="text-text-primary font-medium">Filter by:</span>
+                    </div>
+                    
+                    <select id="service-filter" class="input-sanctuary text-sm min-w-40">
+                        <option value="all">All Services</option>
+                        <option value="facial">Facial Therapies</option>
+                        <option value="brow">Brow Artistry</option>
+                        <option value="color">Color Services</option>
+                        <option value="wellness">Wellness Treatments</option>
+                    </select>
+
+                    <select id="concern-filter" class="input-sanctuary text-sm min-w-40">
+                        <option value="all">All Concerns</option>
+                        <option value="acne">Acne & Scarring</option>
+                        <option value="aging">Anti-Aging</option>
+                        <option value="pigmentation">Pigmentation</option>
+                        <option value="hydration">Hydration</option>
+                        <option value="texture">Skin Texture</option>
+                    </select>
+
+                    <select id="age-filter" class="input-sanctuary text-sm min-w-32">
+                        <option value="all">All Ages</option>
+                        <option value="20s">20-29</option>
+                        <option value="30s">30-39</option>
+                        <option value="40s">40-49</option>
+                        <option value="50s">50+</option>
+                    </select>
+
+                    <button id="reset-filters" class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                        Reset All
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Transformations -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Featured Success Stories
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Discover the journeys behind our most inspiring transformations
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                <!-- Featured Transformation 1 -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="relative">
+                            <img src="https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2" alt="Before facial transformation" class="w-full h-64 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3 bg-error text-white text-xs font-semibold px-2 py-1 rounded">
+                                BEFORE
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3" alt="After facial transformation" class="w-full h-64 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3 bg-success text-white text-xs font-semibold px-2 py-1 rounded">
+                                AFTER
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-serif text-xl font-semibold text-text-primary">Advanced Acne Treatment Journey</h3>
+                            <span class="text-accent font-medium text-sm">6 months</span>
+                        </div>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-primary-100 text-primary-700 text-xs px-2 py-1 rounded">HydraFacial</span>
+                            <span class="bg-secondary-100 text-secondary-700 text-xs px-2 py-1 rounded">Chemical Peel</span>
+                            <span class="bg-accent-100 text-accent-700 text-xs px-2 py-1 rounded">LED Therapy</span>
+                        </div>
+                        
+                        <blockquote class="text-text-secondary italic border-l-4 border-accent pl-4">
+                            "After struggling with acne for years, Sarah's expertise and the customized treatment plan completely transformed not just my skin, but my confidence. I finally feel comfortable in my own skin."
+                        </blockquote>
+                        
+                        <div class="flex items-center justify-between pt-4 border-t border-secondary-100">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                    <span class="text-accent font-semibold text-sm">SC</span>
+                                </div>
+                                <div>
+                                    <p class="text-text-primary font-medium text-sm">Sarah C.</p>
+                                    <p class="text-text-secondary text-xs">Age 28</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-text-primary font-medium text-sm">with Sarah Chen</p>
+                                <p class="text-text-secondary text-xs">Master Aesthetician</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Transformation 2 -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="relative">
+                            <img src="https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg" alt="Before brow transformation" class="w-full h-64 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3 bg-error text-white text-xs font-semibold px-2 py-1 rounded">
+                                BEFORE
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2" alt="After brow transformation" class="w-full h-64 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_800.jpg'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3 bg-success text-white text-xs font-semibold px-2 py-1 rounded">
+                                AFTER
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-serif text-xl font-semibold text-text-primary">Microblading Artistry</h3>
+                            <span class="text-accent font-medium text-sm">Initial + Touch-up</span>
+                        </div>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-primary-100 text-primary-700 text-xs px-2 py-1 rounded">Microblading</span>
+                            <span class="bg-secondary-100 text-secondary-700 text-xs px-2 py-1 rounded">Brow Mapping</span>
+                            <span class="bg-accent-100 text-accent-700 text-xs px-2 py-1 rounded">Color Matching</span>
+                        </div>
+                        
+                        <blockquote class="text-text-secondary italic border-l-4 border-accent pl-4">
+                            "Emma's artistry is incredible! She created the perfect brows that frame my face beautifully. The microblading looks so natural, people think I was born with perfect brows."
+                        </blockquote>
+                        
+                        <div class="flex items-center justify-between pt-4 border-t border-secondary-100">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                                    <span class="text-accent font-semibold text-sm">MR</span>
+                                </div>
+                                <div>
+                                    <p class="text-text-primary font-medium text-sm">Maria R.</p>
+                                    <p class="text-text-secondary text-xs">Age 35</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-text-primary font-medium text-sm">with Emma Thompson</p>
+                                <p class="text-text-secondary text-xs">Brow Artist</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Complete Gallery
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Browse our full collection of authentic transformations
+                </p>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Transformation Card 1 -->
+                <div class="transformation-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-service="facial" data-concern="acne" data-age="20s">
+                    <div class="relative overflow-hidden rounded-lg mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Facial transformation result" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <p class="font-medium text-sm">View Full Story</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-serif text-lg font-semibold text-text-primary">Acne Clearing Success</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-primary-100 text-primary-700 text-xs px-2 py-1 rounded">HydraFacial</span>
+                            <span class="bg-secondary-100 text-secondary-700 text-xs px-2 py-1 rounded">Peels</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">3-month journey to clear, radiant skin</p>
+                        <div class="flex items-center justify-between text-xs text-text-secondary">
+                            <span>Age 24</span>
+                            <span>with Sarah Chen</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transformation Card 2 -->
+                <div class="transformation-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-service="color" data-concern="aging" data-age="40s">
+                    <div class="relative overflow-hidden rounded-lg mb-4 group">
+                        <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2" alt="Hair color transformation" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <p class="font-medium text-sm">View Full Story</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-serif text-lg font-semibold text-text-primary">Balayage Transformation</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-accent-100 text-accent-700 text-xs px-2 py-1 rounded">Balayage</span>
+                            <span class="bg-primary-100 text-primary-700 text-xs px-2 py-1 rounded">Toning</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">Natural highlights that brighten and refresh</p>
+                        <div class="flex items-center justify-between text-xs text-text-secondary">
+                            <span>Age 42</span>
+                            <span>with Marcus Rodriguez</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transformation Card 3 -->
+                <div class="transformation-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-service="brow" data-concern="texture" data-age="30s">
+                    <div class="relative overflow-hidden rounded-lg mb-4 group">
+                        <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg" alt="Brow shaping transformation" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <p class="font-medium text-sm">View Full Story</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-serif text-lg font-semibold text-text-primary">Perfect Brow Architecture</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-secondary-100 text-secondary-700 text-xs px-2 py-1 rounded">Shaping</span>
+                            <span class="bg-accent-100 text-accent-700 text-xs px-2 py-1 rounded">Tinting</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">Precision shaping for facial harmony</p>
+                        <div class="flex items-center justify-between text-xs text-text-secondary">
+                            <span>Age 31</span>
+                            <span>with Emma Thompson</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transformation Card 4 -->
+                <div class="transformation-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-service="wellness" data-concern="hydration" data-age="50s">
+                    <div class="relative overflow-hidden rounded-lg mb-4 group">
+                        <img src="https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_1280.jpg" alt="Wellness treatment transformation" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <p class="font-medium text-sm">View Full Story</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-serif text-lg font-semibold text-text-primary">Hydrating Wellness Journey</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-success-100 text-success-700 text-xs px-2 py-1 rounded">Hydrafacial</span>
+                            <span class="bg-primary-100 text-primary-700 text-xs px-2 py-1 rounded">Massage</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">Deep hydration and stress relief treatment</p>
+                        <div class="flex items-center justify-between text-xs text-text-secondary">
+                            <span>Age 52</span>
+                            <span>with Sarah Chen</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transformation Card 5 -->
+                <div class="transformation-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-service="facial" data-concern="pigmentation" data-age="30s">
+                    <div class="relative overflow-hidden rounded-lg mb-4 group">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Pigmentation treatment result" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <p class="font-medium text-sm">View Full Story</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-serif text-lg font-semibold text-text-primary">Pigmentation Correction</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-warning-100 text-warning-700 text-xs px-2 py-1 rounded">IPL</span>
+                            <span class="bg-secondary-100 text-secondary-700 text-xs px-2 py-1 rounded">Vitamin C</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">Even skin tone and reduced dark spots</p>
+                        <div class="flex items-center justify-between text-xs text-text-secondary">
+                            <span>Age 38</span>
+                            <span>with Sarah Chen</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transformation Card 6 -->
+                <div class="transformation-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-service="color" data-concern="aging" data-age="20s">
+                    <div class="relative overflow-hidden rounded-lg mb-4 group">
+                        <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2" alt="Hair styling transformation" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <p class="font-medium text-sm">View Full Story</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-serif text-lg font-semibold text-text-primary">Complete Color Makeover</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-accent-100 text-accent-700 text-xs px-2 py-1 rounded">Full Color</span>
+                            <span class="bg-primary-100 text-primary-700 text-xs px-2 py-1 rounded">Cut & Style</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">Bold new look for a fresh start</p>
+                        <div class="flex items-center justify-between text-xs text-text-secondary">
+                            <span>Age 26</span>
+                            <span>with Marcus Rodriguez</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button id="load-more" class="btn-secondary">
+                    Load More Transformations
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal Highlights -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Seasonal Highlights
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Trending looks and special occasion transformations
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Holiday Glam -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Holiday glam transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-accent text-white text-xs font-semibold px-2 py-1 rounded">
+                            TRENDING
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Holiday Glam Collection</h3>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Sophisticated looks perfect for holiday celebrations and special events
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-accent font-medium text-sm">12 Transformations</span>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            View Collection →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Wedding Season -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=2" alt="Wedding beauty transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_800.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-primary text-white text-xs font-semibold px-2 py-1 rounded">
+                            POPULAR
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Wedding Season Beauty</h3>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Bridal and special occasion looks that photograph beautifully
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-accent font-medium text-sm">18 Transformations</span>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            View Collection →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Summer Refresh -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg" alt="Summer refresh transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-semibold px-2 py-1 rounded">
+                            SEASONAL
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Summer Refresh Looks</h3>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Light, fresh styles perfect for the warmer months ahead
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-accent font-medium text-sm">15 Transformations</span>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            View Collection →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-gradient-to-r from-primary-100 via-surface to-secondary-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-6">
+                Ready for Your Own Transformation?
+            </h2>
+            <p class="text-xl text-text-secondary mb-8 max-w-2xl mx-auto">
+                Join hundreds of satisfied clients who have discovered their best selves at Luxe Beauty Studio
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="book_appointment.html" class="btn-primary text-lg px-8 py-4">
+                    Book Your Consultation
+                </a>
+                <a href="services_universe.html" class="btn-secondary text-lg px-8 py-4">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-xl text-accent">Luxe Beauty Studio</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where your beauty story deserves expert authorship. Experience the perfect blend of science and artistry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Home</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Services</a></li>
+                        <li><a href="book_appointment.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Book Appointment</a></li>
+                        <li><a href="transformation_gallery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Gallery</a></li>
+                        <li><a href="client_portal.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Facial Therapies</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Brow Artistry</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Color Services</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Wellness Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Contact</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p>123 Beauty Lane<br />Luxury District, NY 10001</p>
+                        <p>(555) 123-LUXE</p>
+                        <p>hello@luxebeautystudio.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300 text-sm">© 2025 Luxe Beauty Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filter functionality
+        const serviceFilter = document.getElementById('service-filter');
+        const concernFilter = document.getElementById('concern-filter');
+        const ageFilter = document.getElementById('age-filter');
+        const resetFilters = document.getElementById('reset-filters');
+        const transformationCards = document.querySelectorAll('.transformation-card');
+
+        function filterTransformations() {
+            const serviceValue = serviceFilter.value;
+            const concernValue = concernFilter.value;
+            const ageValue = ageFilter.value;
+
+            transformationCards.forEach(card => {
+                const cardService = card.dataset.service;
+                const cardConcern = card.dataset.concern;
+                const cardAge = card.dataset.age;
+
+                const serviceMatch = serviceValue === 'all' || cardService === serviceValue;
+                const concernMatch = concernValue === 'all' || cardConcern === concernValue;
+                const ageMatch = ageValue === 'all' || cardAge === ageValue;
+
+                if (serviceMatch && concernMatch && ageMatch) {
+                    card.style.display = 'block';
+                    card.classList.add('animate-fade-in');
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        serviceFilter.addEventListener('change', filterTransformations);
+        concernFilter.addEventListener('change', filterTransformations);
+        ageFilter.addEventListener('change', filterTransformations);
+
+        resetFilters.addEventListener('click', function() {
+            serviceFilter.value = 'all';
+            concernFilter.value = 'all';
+            ageFilter.value = 'all';
+            filterTransformations();
+        });
+
+        // Load more functionality
+        document.getElementById('load-more').addEventListener('click', function() {
+            // Simulate loading more content
+            this.textContent = 'Loading...';
+            this.disabled = true;
+            
+            setTimeout(() => {
+                this.textContent = 'Load More Transformations';
+                this.disabled = false;
+                // In a real application, this would load more transformation cards
+            }, 1500);
+        });
+
+        // Transformation card click handlers
+        transformationCards.forEach(card => {
+            card.addEventListener('click', function() {
+                // In a real application, this would open a modal or navigate to a detailed view
+                console.log('Opening transformation details...');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card-sanctuary, .transformation-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

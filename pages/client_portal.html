@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Client Portal - Luxe Beauty Studio</title>
+    <meta name="description" content="Your personalized beauty journey dashboard. Access your treatment history, book appointments, track progress, and enjoy exclusive member benefits." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fluxebeaut2997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sanctuary border-b border-secondary-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-2xl text-accent">Luxe Beauty Studio</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-accent font-medium">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-accent font-medium">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-surface to-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between">
+                <div class="lg:w-2/3 mb-8 lg:mb-0">
+                    <h1 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-4">
+                        Welcome Back, <span class="text-gradient-luxury">Isabella</span>
+                    </h1>
+                    <p class="text-xl text-text-secondary mb-6">
+                        Your personalized beauty sanctuary awaits. Track your journey, manage appointments, and discover exclusive member benefits.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="book_appointment.html" class="btn-primary">Book New Appointment</a>
+                        <button class="btn-secondary">View Beauty Timeline</button>
+                    </div>
+                </div>
+                <div class="lg:w-1/3 text-center">
+                    <div class="relative w-32 h-32 mx-auto mb-4">
+                        <img src="https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="Isabella Martinez profile" class="w-full h-full object-cover rounded-full border-4 border-accent-200" loading="eager" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c9c1e8b5?q=80&w=400&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                    <div class="card-sanctuary inline-block">
+                        <h3 class="font-semibold text-text-primary mb-1">Member Since</h3>
+                        <p class="text-accent font-medium">March 2023</p>
+                        <div class="flex items-center justify-center mt-2">
+                            <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">VIP Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Dashboard -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Loyalty Points -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-accent-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl font-semibold text-text-primary mb-1">2,450</h3>
+                    <p class="text-text-secondary text-sm">Loyalty Points</p>
+                    <p class="text-accent text-xs mt-1">$245 in rewards</p>
+                </div>
+
+                <!-- Total Visits -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-secondary-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl font-semibold text-text-primary mb-1">18</h3>
+                    <p class="text-text-secondary text-sm">Total Visits</p>
+                    <p class="text-secondary text-xs mt-1">Since March 2023</p>
+                </div>
+
+                <!-- Next Appointment -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-primary-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M8 7V3a1 1 0 012 0v4h4V3a1 1 0 012 0v4h2a3 3 0 013 3v8a3 3 0 01-3 3H6a3 3 0 01-3-3v-8a3 3 0 013-3h2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-1">Aug 28</h3>
+                    <p class="text-text-secondary text-sm">Next Visit</p>
+                    <p class="text-primary text-xs mt-1">HydraFacial with Sarah</p>
+                </div>
+
+                <!-- Referrals -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-success-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-success" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl font-semibold text-text-primary mb-1">5</h3>
+                    <p class="text-text-secondary text-sm">Friends Referred</p>
+                    <p class="text-success text-xs mt-1">$150 earned</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dashboard Content -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Column - Appointments & Beauty Profile -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Upcoming Appointments -->
+                    <div class="card-sanctuary">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="font-serif text-2xl font-semibold text-text-primary">Upcoming Appointments</h2>
+                            <a href="book_appointment.html" class="text-accent hover:text-accent-700 font-medium text-sm">Book New</a>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <!-- Appointment 1 -->
+                            <div class="border border-secondary-200 rounded-lg p-4 hover:shadow-sanctuary-soft transition-all duration-300">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-semibold text-text-primary">HydraFacial Treatment</h3>
+                                            <p class="text-text-secondary text-sm">with Sarah Chen</p>
+                                            <p class="text-accent text-sm font-medium">Wednesday, Aug 28 • 2:00 PM</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex space-x-2">
+                                        <button class="text-secondary hover:text-secondary-700 text-sm font-medium">Reschedule</button>
+                                        <button class="text-error hover:text-error-700 text-sm font-medium">Cancel</button>
+                                    </div>
+                                </div>
+                                <div class="mt-3 p-3 bg-accent-50 rounded-lg">
+                                    <p class="text-sm text-text-secondary">
+                                        <strong>Pre-visit reminder:</strong> Avoid sun exposure 24 hours before treatment. Arrive 15 minutes early for consultation.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Appointment 2 -->
+                            <div class="border border-secondary-200 rounded-lg p-4 hover:shadow-sanctuary-soft transition-all duration-300">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-semibold text-text-primary">Brow Touch-up</h3>
+                                            <p class="text-text-secondary text-sm">with Emma Thompson</p>
+                                            <p class="text-primary text-sm font-medium">Friday, Sep 6 • 11:00 AM</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex space-x-2">
+                                        <button class="text-secondary hover:text-secondary-700 text-sm font-medium">Reschedule</button>
+                                        <button class="text-error hover:text-error-700 text-sm font-medium">Cancel</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beauty Timeline -->
+                    <div class="card-sanctuary">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="font-serif text-2xl font-semibold text-text-primary">Beauty Timeline</h2>
+                            <button class="text-accent hover:text-accent-700 font-medium text-sm">View All</button>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <!-- Timeline Item 1 -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-3 h-3 bg-accent rounded-full mt-2 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <h3 class="font-semibold text-text-primary">Advanced Facial Therapy</h3>
+                                        <span class="text-text-secondary text-sm">Aug 15, 2025</span>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-2">HydraFacial with vitamin C infusion • Sarah Chen</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center">
+                                            <div class="flex text-accent">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                            </div>
+                                            <span class="text-text-secondary text-sm ml-2">5.0</span>
+                                        </div>
+                                        <button class="text-accent hover:text-accent-700 text-sm font-medium">View Photos</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 2 -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-3 h-3 bg-secondary rounded-full mt-2 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <h3 class="font-semibold text-text-primary">Brow Artistry Session</h3>
+                                        <span class="text-text-secondary text-sm">Jul 28, 2025</span>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-2">Microblading touch-up and tinting • Emma Thompson</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center">
+                                            <div class="flex text-accent">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                            </div>
+                                            <span class="text-text-secondary text-sm ml-2">5.0</span>
+                                        </div>
+                                        <button class="text-accent hover:text-accent-700 text-sm font-medium">View Photos</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 3 -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-3 h-3 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <h3 class="font-semibold text-text-primary">Color Transformation</h3>
+                                        <span class="text-text-secondary text-sm">Jun 10, 2025</span>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-2">Balayage highlights with toner • Marcus Rodriguez</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center">
+                                            <div class="flex text-accent">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                            </div>
+                                            <span class="text-text-secondary text-sm ml-2">5.0</span>
+                                        </div>
+                                        <button class="text-accent hover:text-accent-700 text-sm font-medium">View Photos</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- My Beauty Profile -->
+                    <div class="card-sanctuary">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="font-serif text-2xl font-semibold text-text-primary">My Beauty Profile</h2>
+                            <button class="text-accent hover:text-accent-700 font-medium text-sm">Edit Profile</button>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Skin Analysis -->
+                            <div class="border border-secondary-200 rounded-lg p-4">
+                                <h3 class="font-semibold text-text-primary mb-3">Current Skin Analysis</h3>
+                                <div class="space-y-2">
+                                    <div class="flex justify-between">
+                                        <span class="text-text-secondary text-sm">Skin Type:</span>
+                                        <span class="text-text-primary text-sm font-medium">Combination</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-text-secondary text-sm">Primary Concern:</span>
+                                        <span class="text-text-primary text-sm font-medium">Fine Lines</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-text-secondary text-sm">Sensitivity Level:</span>
+                                        <span class="text-text-primary text-sm font-medium">Low</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-text-secondary text-sm">Last Updated:</span>
+                                        <span class="text-text-secondary text-sm">Aug 15, 2025</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Beauty Goals -->
+                            <div class="border border-secondary-200 rounded-lg p-4">
+                                <h3 class="font-semibold text-text-primary mb-3">Beauty Goals</h3>
+                                <div class="space-y-2">
+                                    <div class="flex items-center">
+                                        <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span class="text-text-primary text-sm">Improve skin texture</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <svg class="w-4 h-4 text-success mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                        <span class="text-text-primary text-sm">Maintain brow shape</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <svg class="w-4 h-4 text-warning mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <span class="text-text-primary text-sm">Reduce fine lines</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <span class="text-text-primary text-sm">Seasonal color refresh</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Allergies & Preferences -->
+                        <div class="mt-6 p-4 bg-error-50 rounded-lg">
+                            <h3 class="font-semibold text-text-primary mb-2">Important Notes</h3>
+                            <div class="space-y-1">
+                                <p class="text-text-secondary text-sm"><strong>Allergies:</strong> Shellfish, certain fragrances</p>
+                                <p class="text-text-secondary text-sm"><strong>Preferences:</strong> Natural products, minimal downtime treatments</p>
+                                <p class="text-text-secondary text-sm"><strong>Avoid:</strong> Retinol treatments before events</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Loyalty & Recommendations -->
+                <div class="space-y-8">
+                    <!-- Loyalty Program -->
+                    <div class="card-sanctuary">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-accent to-accent-600 rounded-full flex items-center justify-center">
+                                <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <h2 class="font-serif text-xl font-semibold text-text-primary mb-2">VIP Member Status</h2>
+                            <p class="text-text-secondary text-sm">You're in our highest tier!</p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Points Progress -->
+                            <div>
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="text-text-secondary text-sm">Points to next reward</span>
+                                    <span class="text-accent font-semibold">550 points</span>
+                                </div>
+                                <div class="w-full bg-secondary-200 rounded-full h-2">
+                                    <div class="bg-accent h-2 rounded-full" style="width: 82%"></div>
+                                </div>
+                                <p class="text-text-secondary text-xs mt-1">2,450 / 3,000 points</p>
+                            </div>
+
+                            <!-- Available Rewards -->
+                            <div class="border-t border-secondary-200 pt-4">
+                                <h3 class="font-semibold text-text-primary mb-3">Available Rewards</h3>
+                                <div class="space-y-2">
+                                    <div class="flex justify-between items-center p-2 bg-accent-50 rounded-lg">
+                                        <span class="text-text-primary text-sm">Free Brow Touch-up</span>
+                                        <button class="text-accent hover:text-accent-700 text-xs font-medium">Redeem</button>
+                                    </div>
+                                    <div class="flex justify-between items-center p-2 bg-secondary-50 rounded-lg">
+                                        <span class="text-text-primary text-sm">20% Off Next Service</span>
+                                        <button class="text-secondary hover:text-secondary-700 text-xs font-medium">Redeem</button>
+                                    </div>
+                                    <div class="flex justify-between items-center p-2 bg-primary-50 rounded-lg">
+                                        <span class="text-text-primary text-sm">Complimentary Add-on</span>
+                                        <button class="text-primary hover:text-primary-700 text-xs font-medium">Redeem</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Personalized Recommendations -->
+                    <div class="card-sanctuary">
+                        <h2 class="font-serif text-xl font-semibold text-text-primary mb-4">Recommended for You</h2>
+                        
+                        <div class="space-y-4">
+                            <!-- Recommendation 1 -->
+                            <div class="border border-secondary-200 rounded-lg p-4">
+                                <div class="flex items-start space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=100&auto=format&fit=crop" alt="Vitamin C Facial" class="w-12 h-12 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=1'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-text-primary text-sm mb-1">Vitamin C Brightening Facial</h3>
+                                        <p class="text-text-secondary text-xs mb-2">Perfect for your skin type and goals</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-accent font-semibold text-sm">$165</span>
+                                            <button class="text-accent hover:text-accent-700 text-xs font-medium">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recommendation 2 -->
+                            <div class="border border-secondary-200 rounded-lg p-4">
+                                <div class="flex items-start space-x-3">
+                                    <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_150.jpg" alt="Anti-aging serum" class="w-12 h-12 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=100&auto=format&fit=crop'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-text-primary text-sm mb-1">Retinol Night Serum</h3>
+                                        <p class="text-text-secondary text-xs mb-2">Recommended by Sarah for your goals</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-accent font-semibold text-sm">$89</span>
+                                            <button class="text-accent hover:text-accent-700 text-xs font-medium">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recommendation 3 -->
+                            <div class="border border-secondary-200 rounded-lg p-4">
+                                <div class="flex items-start space-x-3">
+                                    <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=1" alt="Wellness treatment" class="w-12 h-12 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_150.jpg'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-text-primary text-sm mb-1">Stress Relief Facial</h3>
+                                        <p class="text-text-secondary text-xs mb-2">Trending among VIP members</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-accent font-semibold text-sm">$195</span>
+                                            <button class="text-accent hover:text-accent-700 text-xs font-medium">Learn More</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exclusive Content Access -->
+                    <div class="card-sanctuary">
+                        <h2 class="font-serif text-xl font-semibold text-text-primary mb-4">Member Exclusive</h2>
+                        
+                        <div class="space-y-4">
+                            <!-- Exclusive Content 1 -->
+                            <div class="border border-accent-200 rounded-lg p-4 bg-accent-50">
+                                <div class="flex items-center mb-2">
+                                    <svg class="w-4 h-4 text-accent mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                                    </svg>
+                                    <span class="text-accent font-semibold text-sm">New Tutorial</span>
+                                </div>
+                                <h3 class="font-semibold text-text-primary text-sm mb-1">Fall Skincare Transition</h3>
+                                <p class="text-text-secondary text-xs mb-2">Expert tips from Sarah Chen</p>
+                                <button class="text-accent hover:text-accent-700 text-xs font-medium">Watch Now</button>
+                            </div>
+
+                            <!-- Exclusive Content 2 -->
+                            <div class="border border-secondary-200 rounded-lg p-4">
+                                <div class="flex items-center mb-2">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+                                        <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                                    </svg>
+                                    <span class="text-secondary font-semibold text-sm">Early Access</span>
+                                </div>
+                                <h3 class="font-semibold text-text-primary text-sm mb-1">New Treatment Preview</h3>
+                                <p class="text-text-secondary text-xs mb-2">Be the first to try our latest service</p>
+                                <button class="text-secondary hover:text-secondary-700 text-xs font-medium">Learn More</button>
+                            </div>
+
+                            <!-- Exclusive Content 3 -->
+                            <div class="border border-primary-200 rounded-lg p-4">
+                                <div class="flex items-center mb-2">
+                                    <svg class="w-4 h-4 text-primary mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                                        <circle cx="9" cy="7" r="4"/>
+                                        <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                                    </svg>
+                                    <span class="text-primary font-semibold text-sm">VIP Event</span>
+                                </div>
+                                <h3 class="font-semibold text-text-primary text-sm mb-1">Member Appreciation Night</h3>
+                                <p class="text-text-secondary text-xs mb-2">Sep 15 • Exclusive treatments & gifts</p>
+                                <button class="text-primary hover:text-primary-700 text-xs font-medium">RSVP</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Referral Program -->
+                    <div class="card-sanctuary">
+                        <h2 class="font-serif text-xl font-semibold text-text-primary mb-4">Refer Friends</h2>
+                        
+                        <div class="text-center mb-4">
+                            <div class="w-16 h-16 mx-auto mb-3 bg-success-100 rounded-full flex items-center justify-center">
+                                <svg class="w-8 h-8 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                            <p class="text-text-secondary text-sm mb-4">Share the luxury with friends and earn $30 for each successful referral!</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg">
+                                <span class="text-text-primary text-sm">Your referral code</span>
+                                <div class="flex items-center space-x-2">
+                                    <code class="text-success font-mono text-sm">ISABELLA30</code>
+                                    <button class="text-success hover:text-success-700 text-xs font-medium">Copy</button>
+                                </div>
+                            </div>
+                            
+                            <button class="w-full btn-secondary text-sm py-2">Share with Friends</button>
+                            
+                            <div class="text-center">
+                                <p class="text-text-secondary text-xs">5 friends referred • $150 earned</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-xl text-accent">Luxe Beauty Studio</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where your beauty story deserves expert authorship. Experience the perfect blend of science and artistry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Home</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Services</a></li>
+                        <li><a href="book_appointment.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Book Appointment</a></li>
+                        <li><a href="transformation_gallery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Gallery</a></li>
+                        <li><a href="client_portal.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Facial Therapies</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Brow Artistry</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Color Services</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Wellness Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Contact</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p>123 Beauty Lane<br />Luxury District, NY 10001</p>
+                        <p>(555) 123-LUXE</p>
+                        <p>hello@luxebeautystudio.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300 text-sm">© 2025 Luxe Beauty Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tab functionality for different sections
+        function showSection(sectionName) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.dashboard-section');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show selected section
+            const targetSection = document.getElementById(sectionName);
+            if (targetSection) {
+                targetSection.classList.remove('hidden');
+            }
+        }
+
+        // Copy referral code functionality
+        document.addEventListener('click', function(e) {
+            if (e.target.textContent === 'Copy') {
+                const code = e.target.previousElementSibling.textContent;
+                navigator.clipboard.writeText(code).then(function() {
+                    e.target.textContent = 'Copied!';
+                    setTimeout(() => {
+                        e.target.textContent = 'Copy';
+                    }, 2000);
+                });
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card-sanctuary, section').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Progress bar animation
+        function animateProgressBar() {
+            const progressBar = document.querySelector('.bg-accent');
+            if (progressBar) {
+                progressBar.style.width = '0%';
+                setTimeout(() => {
+                    progressBar.style.width = '82%';
+                }, 500);
+            }
+        }
+
+        // Initialize animations when page loads
+        window.addEventListener('load', function() {
+            animateProgressBar();
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

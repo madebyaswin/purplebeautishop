@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact & Location - Luxe Beauty Studio</title>
+    <meta name="description" content="Visit Luxe Beauty Studio at our convenient location. Find directions, parking information, contact details, and explore our luxury beauty sanctuary." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fluxebeaut2997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sanctuary border-b border-secondary-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-2xl text-accent">Luxe Beauty Studio</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-accent font-medium">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-accent font-medium">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-16 bg-gradient-to-br from-surface to-background overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
+                <defs>
+                    <pattern id="contact-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="1" fill="currentColor" class="text-accent"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#contact-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl font-semibold text-text-primary mb-6 leading-tight">
+                Visit Our 
+                <span class="text-gradient-luxury">Beauty Sanctuary</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-3xl mx-auto leading-relaxed">
+                Discover our luxurious studio where every detail is designed for your comfort and transformation
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="book_appointment.html" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
+                    Schedule Your Visit
+                </a>
+                <a href="#virtual-tour" class="text-accent hover:text-accent-700 font-medium text-lg transition-colors duration-300 w-full sm:w-auto">
+                    Take Virtual Tour →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Cards -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Phone Contact -->
+                <div class="card-sanctuary text-center hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="w-16 h-16 mx-auto mb-6 bg-accent-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Call Us</h3>
+                    <p class="text-text-secondary mb-4">Speak with our beauty concierge</p>
+                    <a href="tel:+15551234589" class="text-accent font-semibold hover:text-accent-700 transition-colors duration-300">
+                        (555) 123-LUXE
+                    </a>
+                    <p class="text-text-secondary text-sm mt-2">Response within 2 hours</p>
+                </div>
+
+                <!-- Email Contact -->
+                <div class="card-sanctuary text-center hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="w-16 h-16 mx-auto mb-6 bg-secondary-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Email Us</h3>
+                    <p class="text-text-secondary mb-4">Detailed inquiries welcome</p>
+                    <a href="mailto:hello@luxebeautystudio.com" class="text-accent font-semibold hover:text-accent-700 transition-colors duration-300">
+                        hello@luxebeautystudio.com
+                    </a>
+                    <p class="text-text-secondary text-sm mt-2">Response within 4 hours</p>
+                </div>
+
+                <!-- Location -->
+                <div class="card-sanctuary text-center hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="w-16 h-16 mx-auto mb-6 bg-primary-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Visit Us</h3>
+                    <p class="text-text-secondary mb-4">Luxury District location</p>
+                    <p class="text-accent font-semibold">123 Beauty Lane<br />New York, NY 10001</p>
+                    <p class="text-text-secondary text-sm mt-2">Valet parking available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Map & Location Details -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Map Container -->
+                <div class="order-2 lg:order-1">
+                    <div class="card-sanctuary p-0 overflow-hidden">
+                        <div class="relative h-96 bg-gradient-to-br from-secondary-100 to-primary-100 flex items-center justify-center">
+                            <!-- Map Placeholder -->
+                            <div class="text-center">
+                                <svg class="w-16 h-16 mx-auto mb-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 4m0 13V4m0 0L9 7"/>
+                                </svg>
+                                <p class="text-text-secondary font-medium">Interactive Map</p>
+                                <p class="text-text-secondary text-sm">123 Beauty Lane, New York, NY 10001</p>
+                            </div>
+                            <!-- Map Overlay Buttons -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2">
+                                <button class="bg-white/90 backdrop-blur-sm p-2 rounded-lg shadow-sanctuary-soft hover:bg-white transition-all duration-300">
+                                    <svg class="w-5 h-5 text-text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                                    </svg>
+                                </button>
+                                <button class="bg-white/90 backdrop-blur-sm p-2 rounded-lg shadow-sanctuary-soft hover:bg-white transition-all duration-300">
+                                    <svg class="w-5 h-5 text-text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Map Actions -->
+                        <div class="p-6 bg-white">
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <button class="btn-primary flex-1 flex items-center justify-center space-x-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 4m0 13V4m0 0L9 7"/>
+                                    </svg>
+                                    <span>Get Directions</span>
+                                </button>
+                                <button class="btn-secondary flex-1 flex items-center justify-center space-x-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3a1 1 0 011-1h6a1 1 0 011 1v4h3a1 1 0 011 1v8a1 1 0 01-1 1H5a1 1 0 01-1-1V8a1 1 0 011-1h3z"/>
+                                    </svg>
+                                    <span>Save Location</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location Information -->
+                <div class="order-1 lg:order-2">
+                    <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-8">
+                        Find Your Way to Beauty
+                    </h2>
+
+                    <!-- Address & Directions -->
+                    <div class="space-y-8">
+                        <div class="card-sanctuary">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    </svg>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Studio Address</h3>
+                                    <p class="text-text-secondary mb-3">
+                                        123 Beauty Lane<br />
+                                        Luxury District<br />
+                                        New York, NY 10001
+                                    </p>
+                                    <div class="text-sm text-text-secondary space-y-1">
+                                        <p><span class="font-medium">From Manhattan:</span> 15 minutes via FDR Drive</p>
+                                        <p><span class="font-medium">From Brooklyn:</span> 25 minutes via Manhattan Bridge</p>
+                                        <p><span class="font-medium">From Queens:</span> 30 minutes via Queensboro Bridge</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Parking Information -->
+                        <div class="card-sanctuary">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2"/>
+                                    </svg>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Parking Options</h3>
+                                    <div class="space-y-2 text-sm text-text-secondary">
+                                        <div class="flex justify-between">
+                                            <span>Complimentary Valet</span>
+                                            <span class="text-success font-medium">Available</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Self-Parking Garage</span>
+                                            <span class="text-text-secondary">$8/hour</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Street Parking</span>
+                                            <span class="text-text-secondary">Metered</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Validation</span>
+                                            <span class="text-success font-medium">2 hours free</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Public Transportation -->
+                        <div class="card-sanctuary">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
+                                    </svg>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Public Transit</h3>
+                                    <div class="space-y-2 text-sm text-text-secondary">
+                                        <div class="flex justify-between">
+                                            <span>Subway: 4, 5, 6 Lines</span>
+                                            <span>3 blocks walk</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Bus: M15, M103</span>
+                                            <span>1 block walk</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Taxi/Uber Drop-off</span>
+                                            <span class="text-success font-medium">Front entrance</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Accessibility -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Hours of Operation -->
+                <div class="card-sanctuary">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h2 class="font-serif text-2xl font-semibold text-text-primary">Hours of Operation</h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center py-2 border-b border-secondary-100">
+                            <span class="font-medium text-text-primary">Monday - Tuesday</span>
+                            <span class="text-text-secondary">Closed</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-secondary-100">
+                            <span class="font-medium text-text-primary">Wednesday - Friday</span>
+                            <span class="text-text-secondary">10:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-secondary-100">
+                            <span class="font-medium text-text-primary">Saturday</span>
+                            <span class="text-text-secondary">9:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-secondary-100">
+                            <span class="font-medium text-text-primary">Sunday</span>
+                            <span class="text-text-secondary">11:00 AM - 5:00 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-accent-50 rounded-lg">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-accent mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <div>
+                                <p class="text-sm font-medium text-accent">Holiday Schedule</p>
+                                <p class="text-sm text-text-secondary">Extended hours available for special events. Holiday closures posted 2 weeks in advance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accessibility Information -->
+                <div class="card-sanctuary">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h2 class="font-serif text-2xl font-semibold text-text-primary">Accessibility & Comfort</h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-text-secondary">Wheelchair accessible entrance and facilities</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-text-secondary">Elevator access to all treatment floors</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-text-secondary">Accessible restrooms and changing areas</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-text-secondary">Adjustable treatment chairs and tables</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-text-secondary">Companion seating in all treatment rooms</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-text-secondary">Large print menus and service descriptions</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-secondary-50 rounded-lg">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-secondary mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <div>
+                                <p class="text-sm font-medium text-secondary">Special Accommodations</p>
+                                <p class="text-sm text-text-secondary">Please call ahead to discuss any specific accessibility needs. We're committed to ensuring every client feels comfortable.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Tour Section -->
+    <section id="virtual-tour" class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-6">
+                    Virtual Studio Tour
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Explore our luxurious spaces from the comfort of your home before your first visit
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Reception Area -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Luxurious reception area with comfortable seating" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">360° View Available</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Reception & Lounge</h3>
+                    <p class="text-text-secondary text-sm">
+                        Elegant welcome area with comfortable seating, refreshment station, and consultation spaces
+                    </p>
+                </div>
+
+                <!-- Treatment Rooms -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Private treatment room with professional equipment" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">360° View Available</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Treatment Suites</h3>
+                    <p class="text-text-secondary text-sm">
+                        Private, serene treatment rooms equipped with state-of-the-art technology and comfort amenities
+                    </p>
+                </div>
+
+                <!-- Relaxation Area -->
+                <div class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_1280.jpg" alt="Peaceful relaxation area with ambient lighting" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">360° View Available</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Wellness Sanctuary</h3>
+                    <p class="text-text-secondary text-sm">
+                        Tranquil relaxation space for pre and post-treatment mindfulness and rejuvenation
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="btn-primary text-lg px-8 py-4">
+                    Start Full Virtual Tour
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & FAQ -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="card-sanctuary">
+                    <h2 class="font-serif text-3xl font-semibold text-text-primary mb-6">Get In Touch</h2>
+                    <p class="text-text-secondary mb-8">
+                        Have questions about our services or ready to schedule your consultation? We're here to help create your perfect beauty experience.
+                    </p>
+
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="first-name" class="block text-sm font-medium text-text-primary mb-2">First Name</label>
+                                <input type="text" id="first-name" name="first-name" class="input-sanctuary" placeholder="Sarah" />
+                            </div>
+                            <div>
+                                <label for="last-name" class="block text-sm font-medium text-text-primary mb-2">Last Name</label>
+                                <input type="text" id="last-name" name="last-name" class="input-sanctuary" placeholder="Johnson" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-text-primary mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="input-sanctuary" placeholder="sarah@example.com" />
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-text-primary mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="input-sanctuary" placeholder="(555) 123-4567" />
+                        </div>
+
+                        <div>
+                            <label for="inquiry-type" class="block text-sm font-medium text-text-primary mb-2">Inquiry Type</label>
+                            <select id="inquiry-type" name="inquiry-type" class="input-sanctuary">
+                                <option>New Client Consultation</option>
+                                <option>Existing Appointment Changes</option>
+                                <option>Service Questions</option>
+                                <option>Product Information</option>
+                                <option>General Feedback</option>
+                                <option>Special Event Booking</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-text-primary mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" class="input-sanctuary" placeholder="Tell us about your beauty goals and any questions you have..."></textarea>
+                        </div>
+
+                        <div class="flex items-start space-x-3">
+                            <input type="checkbox" id="newsletter" name="newsletter" class="mt-1 w-4 h-4 text-accent border-secondary-200 rounded focus:ring-accent" />
+                            <label for="newsletter" class="text-sm text-text-secondary">
+                                I'd like to receive beauty tips, exclusive offers, and studio updates via email
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- FAQ Section -->
+                <div>
+                    <h2 class="font-serif text-3xl font-semibold text-text-primary mb-8">Frequently Asked Questions</h2>
+
+                    <div class="space-y-4">
+                        <!-- FAQ Item 1 -->
+                        <div class="card-sanctuary">
+                            <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ('faq1')">
+                                <h3 class="font-semibold text-text-primary">What should I expect during my first visit?</h3>
+                                <svg id="faq1-icon" class="w-5 h-5 text-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div id="faq1-content" class="hidden mt-4 text-text-secondary text-sm">
+                                <p>Your first visit begins with a comprehensive consultation where we discuss your beauty goals, skin concerns, and lifestyle. We'll perform a detailed skin analysis and create a personalized treatment plan. Please arrive 15 minutes early to complete intake forms and enjoy our welcome amenities.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 2 -->
+                        <div class="card-sanctuary">
+                            <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ('faq2')">
+                                <h3 class="font-semibold text-text-primary">How far in advance should I book appointments?</h3>
+                                <svg id="faq2-icon" class="w-5 h-5 text-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div id="faq2-content" class="hidden mt-4 text-text-secondary text-sm">
+                                <p>We recommend booking 2-3 weeks in advance for regular services and 4-6 weeks for special occasions or with specific artists. Same-day appointments may be available for certain services. Our online booking system shows real-time availability.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 3 -->
+                        <div class="card-sanctuary">
+                            <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ('faq3')">
+                                <h3 class="font-semibold text-text-primary">What is your cancellation policy?</h3>
+                                <svg id="faq3-icon" class="w-5 h-5 text-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div id="faq3-content" class="hidden mt-4 text-text-secondary text-sm">
+                                <p>We require 24-hour notice for cancellations or rescheduling. Late cancellations or no-shows may incur a 50% service fee. We understand emergencies happen and will work with you on a case-by-case basis.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 4 -->
+                        <div class="card-sanctuary">
+                            <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ('faq4')">
+                                <h3 class="font-semibold text-text-primary">Do you offer payment plans or packages?</h3>
+                                <svg id="faq4-icon" class="w-5 h-5 text-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div id="faq4-content" class="hidden mt-4 text-text-secondary text-sm">
+                                <p>Yes! We offer service packages with savings up to 20%, gift certificates, and flexible payment options. Our membership program includes monthly treatments, product discounts, and priority booking. Ask about our seasonal promotions.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 5 -->
+                        <div class="card-sanctuary">
+                            <button class="w-full text-left flex justify-between items-center" onclick="toggleFAQ('faq5')">
+                                <h3 class="font-semibold text-text-primary">Are your products cruelty-free and sustainable?</h3>
+                                <svg id="faq5-icon" class="w-5 h-5 text-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div id="faq5-content" class="hidden mt-4 text-text-secondary text-sm">
+                                <p>Absolutely. We exclusively use cruelty-free, ethically sourced products from certified sustainable brands. Our product selection prioritizes clean ingredients, eco-friendly packaging, and companies that align with our values of conscious beauty.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contact & After Hours -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-6">
+                    24/7 Support & Emergency Contact
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    We're committed to supporting you beyond your appointment hours
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Emergency Support -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-6 bg-error-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-error" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Emergency Line</h3>
+                    <p class="text-text-secondary mb-4">For urgent post-treatment concerns</p>
+                    <a href="tel:+15551234911" class="text-error font-semibold hover:text-error-700 transition-colors duration-300">
+                        (555) 123-4911
+                    </a>
+                    <p class="text-text-secondary text-sm mt-2">Available 24/7</p>
+                </div>
+
+                <!-- After Hours Support -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-6 bg-warning-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">After Hours Support</h3>
+                    <p class="text-text-secondary mb-4">Non-urgent questions and care</p>
+                    <a href="mailto:support@luxebeautystudio.com" class="text-warning font-semibold hover:text-warning-700 transition-colors duration-300">
+                        support@luxebeautystudio.com
+                    </a>
+                    <p class="text-text-secondary text-sm mt-2">Response within 2 hours</p>
+                </div>
+
+                <!-- Online Resources -->
+                <div class="card-sanctuary text-center">
+                    <div class="w-16 h-16 mx-auto mb-6 bg-success-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Self-Care Resources</h3>
+                    <p class="text-text-secondary mb-4">Treatment aftercare guides</p>
+                    <a href="client_portal.html" class="text-success font-semibold hover:text-success-700 transition-colors duration-300">
+                        Access Portal
+                    </a>
+                    <p class="text-text-secondary text-sm mt-2">Available anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-xl text-accent">Luxe Beauty Studio</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where your beauty story deserves expert authorship. Experience the perfect blend of science and artistry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Home</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Services</a></li>
+                        <li><a href="book_appointment.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Book Appointment</a></li>
+                        <li><a href="transformation_gallery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Gallery</a></li>
+                        <li><a href="client_portal.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Facial Therapies</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Brow Artistry</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Color Services</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Wellness Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Contact</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p>123 Beauty Lane<br />Luxury District, NY 10001</p>
+                        <p>(555) 123-LUXE</p>
+                        <p>hello@luxebeautystudio.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300 text-sm">© 2025 Luxe Beauty Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ Toggle Function
+        function toggleFAQ(faqId) {
+            const content = document.getElementById(faqId + '-content');
+            const icon = document.getElementById(faqId + '-icon');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Form submission handling
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Show success message (in a real app, this would submit to a server)
+            alert('Thank you for your message! We\'ll get back to you within 2 hours.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card-sanctuary, section').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Virtual tour interaction
+        document.querySelectorAll('.card-sanctuary').forEach(card => {
+            card.addEventListener('click', function() {
+                if (this.querySelector('img')) {
+                    // In a real implementation, this would open a 360° viewer
+                    console.log('Opening virtual tour for:', this.querySelector('h3').textContent);
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

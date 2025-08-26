@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxe Beauty Studio - Your Beauty Story Deserves Expert Authorship</title>
+    <meta name="description" content="Premium beauty and wellness destination offering transformative experiences. Book your appointment at Luxe Beauty Studio where science meets artistry." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fluxebeaut2997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sanctuary border-b border-secondary-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-2xl text-accent">Luxe Beauty Studio</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-accent font-medium">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-accent font-medium">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Luxurious beauty studio interior" class="w-full h-full object-cover" loading="eager" onerror="this.src='https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=2940&h=1960&dpr=2'; this.onerror=null;" />
+            <div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-background/90"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl font-semibold text-text-primary mb-6 leading-tight">
+                    Your Beauty Story Deserves 
+                    <span class="text-gradient-luxury">Expert Authorship</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-2xl mx-auto leading-relaxed">
+                    Where science meets artistry in a sanctuary designed for your transformation
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="book_appointment.html" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
+                        Book Your Transformation
+                    </a>
+                    <a href="#philosophy" class="text-accent hover:text-accent-700 font-medium text-lg transition-colors duration-300 w-full sm:w-auto">
+                        Discover Our Philosophy →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Booking Widget -->
+        <div class="fixed bottom-6 right-6 z-40 hidden lg:block">
+            <div class="bg-surface shadow-sanctuary rounded-2xl p-6 w-80">
+                <h3 class="font-serif text-lg font-semibold text-text-primary mb-4">Quick Booking</h3>
+                <div class="space-y-3">
+                    <select class="input-sanctuary text-sm">
+                        <option>Select Service</option>
+                        <option>Advanced Facial Therapy</option>
+                        <option>Precision Brow Artistry</option>
+                        <option>Transformative Color</option>
+                        <option>Wellness Treatment</option>
+                    </select>
+                    <input type="date" class="input-sanctuary text-sm" min="2025-08-26" />
+                    <a href="book_appointment.html" class="btn-primary w-full text-center text-sm py-2">
+                        Check Availability
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Experiences Section -->
+    <section id="services" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-6">
+                    Signature Experiences
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Discover our curated collection of transformative treatments, each designed to enhance your natural beauty
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Advanced Facial Therapies -->
+                <div class="group card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg" alt="Advanced facial therapy treatment" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">View Before & After</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Advanced Facial Therapies</h3>
+                    <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                        Customized treatments using cutting-edge technology and premium skincare formulations
+                    </p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-accent font-semibold">From $180</span>
+                        <span class="text-text-secondary text-sm">90 minutes</span>
+                    </div>
+                </div>
+
+                <!-- Precision Brow Artistry -->
+                <div class="group card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Precision brow artistry service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">View Before & After</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Precision Brow Artistry</h3>
+                    <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                        Expert shaping, tinting, and microblading for perfectly sculpted brows
+                    </p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-accent font-semibold">From $85</span>
+                        <span class="text-text-secondary text-sm">45 minutes</span>
+                    </div>
+                </div>
+
+                <!-- Transformative Color Services -->
+                <div class="group card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Hair color transformation service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">View Before & After</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Transformative Color Services</h3>
+                    <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                        From subtle highlights to bold transformations with premium color systems
+                    </p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-accent font-semibold">From $220</span>
+                        <span class="text-text-secondary text-sm">3 hours</span>
+                    </div>
+                </div>
+
+                <!-- Wellness-Focused Treatments -->
+                <div class="group card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_1280.jpg" alt="Wellness spa treatment" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400"></div>
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                            <p class="text-sm font-medium">View Before & After</p>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Wellness-Focused Treatments</h3>
+                    <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                        Holistic treatments combining beauty with stress relief and mindfulness
+                    </p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-accent font-semibold">From $150</span>
+                        <span class="text-text-secondary text-sm">75 minutes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="services_universe.html" class="btn-secondary">Explore All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Your Artists Section -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-6">
+                    Meet Your Artists
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Our team of certified beauty professionals brings years of expertise and passion to every service
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Artist 1 -->
+                <div class="card-sanctuary text-center">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <img src="https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sarah Chen - Master Aesthetician" class="w-full h-full object-cover rounded-full" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c9c1e8b5?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">Sarah Chen</h3>
+                    <p class="text-accent font-medium mb-3">Master Aesthetician</p>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Specializing in advanced facial therapies and anti-aging treatments with 12 years of experience
+                    </p>
+                    <div class="flex justify-center space-x-2 text-xs text-text-secondary">
+                        <span class="bg-secondary-100 px-2 py-1 rounded">Certified Dermalogica</span>
+                        <span class="bg-secondary-100 px-2 py-1 rounded">HydraFacial Expert</span>
+                    </div>
+                </div>
+
+                <!-- Artist 2 -->
+                <div class="card-sanctuary text-center">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Marcus Rodriguez - Color Specialist" class="w-full h-full object-cover rounded-full" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">Marcus Rodriguez</h3>
+                    <p class="text-accent font-medium mb-3">Color Specialist</p>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Award-winning colorist known for creating stunning transformations and natural-looking highlights
+                    </p>
+                    <div class="flex justify-center space-x-2 text-xs text-text-secondary">
+                        <span class="bg-secondary-100 px-2 py-1 rounded">Redken Certified</span>
+                        <span class="bg-secondary-100 px-2 py-1 rounded">Balayage Expert</span>
+                    </div>
+                </div>
+
+                <!-- Artist 3 -->
+                <div class="card-sanctuary text-center">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Emma Thompson - Brow Artist" class="w-full h-full object-cover rounded-full" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">Emma Thompson</h3>
+                    <p class="text-accent font-medium mb-3">Brow Artist</p>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Precision brow specialist with expertise in microblading, shaping, and natural enhancement techniques
+                    </p>
+                    <div class="flex justify-center space-x-2 text-xs text-text-secondary">
+                        <span class="bg-secondary-100 px-2 py-1 rounded">Microblading Certified</span>
+                        <span class="bg-secondary-100 px-2 py-1 rounded">Brow Mapping</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Gallery Preview -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-6">
+                    Real Transformations
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    See the confidence-boosting results our clients achieve through our expert treatments
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Transformation 1 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Facial transformation before and after" class="w-full h-64 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Advanced Facial Results</h3>
+                    <p class="text-text-secondary text-sm mb-3">
+                        "The HydraFacial treatment gave me the glowing skin I've always wanted. Sarah's expertise is unmatched!"
+                    </p>
+                    <p class="text-accent text-sm font-medium">- Jennifer M.</p>
+                </div>
+
+                <!-- Transformation 2 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg" alt="Brow transformation before and after" class="w-full h-64 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Brow Artistry Magic</h3>
+                    <p class="text-text-secondary text-sm mb-3">
+                        "Emma transformed my sparse brows into perfectly shaped arches. The microblading looks so natural!"
+                    </p>
+                    <p class="text-accent text-sm font-medium">- Rachel K.</p>
+                </div>
+
+                <!-- Transformation 3 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Hair color transformation" class="w-full h-64 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_1280.jpg'; this.onerror=null;" />
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-2">Color Transformation</h3>
+                    <p class="text-text-secondary text-sm mb-3">
+                        "Marcus created the perfect balayage that complements my skin tone. I get compliments everywhere I go!"
+                    </p>
+                    <p class="text-accent text-sm font-medium">- Amanda L.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="transformation_gallery.html" class="btn-primary">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beauty Wisdom Preview -->
+    <section id="philosophy" class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-6">
+                    Beauty Wisdom
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Expert insights, seasonal guides, and beauty education from our professional team
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <article class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Winter skincare routine guide" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    </div>
+                    <div class="flex items-center text-xs text-text-secondary mb-2">
+                        <span>August 25, 2025</span>
+                        <span class="mx-2">•</span>
+                        <span>5 min read</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-3">
+                        Winter Skincare: Protecting Your Glow
+                    </h3>
+                    <p class="text-text-secondary text-sm">
+                        Essential tips for maintaining healthy, radiant skin during the colder months with expert-recommended products and techniques.
+                    </p>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg" alt="Ingredient spotlight retinol" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                    <div class="flex items-center text-xs text-text-secondary mb-2">
+                        <span>August 22, 2025</span>
+                        <span class="mx-2">•</span>
+                        <span>7 min read</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-3">
+                        Ingredient Spotlight: Retinol Benefits
+                    </h3>
+                    <p class="text-text-secondary text-sm">
+                        Understanding how retinol works, proper application techniques, and what to expect from this powerful anti-aging ingredient.
+                    </p>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Brow trends 2025" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg'; this.onerror=null;" />
+                    </div>
+                    <div class="flex items-center text-xs text-text-secondary mb-2">
+                        <span>August 20, 2025</span>
+                        <span class="mx-2">•</span>
+                        <span>4 min read</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-text-primary mb-3">
+                        2025 Brow Trends: What's In Style
+                    </h3>
+                    <p class="text-text-secondary text-sm">
+                        From natural feathered brows to bold statement arches, discover the trending brow styles for the new year.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-semibold text-text-primary mb-6">
+                    Trusted Excellence
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Recognized by industry leaders and loved by our clients
+                </p>
+            </div>
+
+            <!-- Certifications and Awards -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-accent-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-1">Best Beauty Studio</h3>
+                    <p class="text-text-secondary text-sm">City Awards 2024</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-secondary-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-1">Certified Professionals</h3>
+                    <p class="text-text-secondary text-sm">Licensed & Insured</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-success-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-success" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-1">500+ Happy Clients</h3>
+                    <p class="text-text-secondary text-sm">5-Star Reviews</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-primary-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+                            <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-text-primary mb-1">Premium Products</h3>
+                    <p class="text-text-secondary text-sm">Exclusive Partnerships</p>
+                </div>
+            </div>
+
+            <!-- Instagram Feed Preview -->
+            <div class="text-center mb-8">
+                <h3 class="font-serif text-2xl font-semibold text-text-primary mb-4">Follow Our Journey</h3>
+                <p class="text-text-secondary mb-8">@luxebeautystudio</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop" alt="Instagram post 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&dpr=1'; this.onerror=null;" />
+                </div>
+                <div class="aspect-square overflow-hidden rounded-lg">
+                    <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&dpr=1" alt="Instagram post 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_800x800.jpg'; this.onerror=null;" />
+                </div>
+                <div class="aspect-square overflow-hidden rounded-lg">
+                    <img src="https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_800.jpg" alt="Instagram post 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                </div>
+                <div class="aspect-square overflow-hidden rounded-lg">
+                    <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&dpr=1" alt="Instagram post 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_800.jpg'; this.onerror=null;" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-xl text-accent">Luxe Beauty Studio</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where your beauty story deserves expert authorship. Experience the perfect blend of science and artistry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Home</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Services</a></li>
+                        <li><a href="book_appointment.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Book Appointment</a></li>
+                        <li><a href="transformation_gallery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Gallery</a></li>
+                        <li><a href="client_portal.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Facial Therapies</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Brow Artistry</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Color Services</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Wellness Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Contact</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p>123 Beauty Lane<br />Luxury District, NY 10001</p>
+                        <p>(555) 123-LUXE</p>
+                        <p>hello@luxebeautystudio.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300 text-sm">© 2025 Luxe Beauty Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Floating booking widget close functionality
+        const floatingWidget = document.querySelector('.fixed.bottom-6.right-6');
+        if (floatingWidget) {
+            // Add close button functionality if needed
+            floatingWidget.addEventListener('click', function(e) {
+                e.stopPropagation();
+            });
+        }
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card-sanctuary, section').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

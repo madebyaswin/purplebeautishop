@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services Universe - Luxe Beauty Studio | Where Science Meets Artistry</title>
+    <meta name="description" content="Discover our comprehensive beauty services from advanced facial therapies to precision color treatments. Expert artistry meets cutting-edge science at Luxe Beauty Studio." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fluxebeaut2997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sanctuary border-b border-secondary-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-2xl text-accent">Luxe Beauty Studio</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-accent font-medium">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-accent font-medium">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Luxurious beauty treatment room" class="w-full h-full object-cover" loading="eager" onerror="this.src='https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=2940&h=1960&dpr=2'; this.onerror=null;" />
+            <div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-background/90"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl font-semibold text-text-primary mb-6 leading-tight">
+                    Where <span class="text-gradient-luxury">Science Meets Artistry</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-2xl mx-auto leading-relaxed">
+                    Discover our comprehensive collection of transformative treatments, each designed with precision and passion
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#services-filter" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto">
+                        Explore Services
+                    </a>
+                    <a href="book_appointment.html" class="text-accent hover:text-accent-700 font-medium text-lg transition-colors duration-300 w-full sm:w-auto">
+                        Book Consultation →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intelligent Filtering System -->
+    <section id="services-filter" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Find Your Perfect Treatment
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Use our intelligent filters to discover services tailored to your needs and schedule
+                </p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="bg-background rounded-2xl p-6 mb-12 shadow-sanctuary-soft">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Filter by Concern -->
+                    <div>
+                        <label class="block text-sm font-semibold text-text-primary mb-3">Filter by Concern</label>
+                        <select id="concern-filter" class="input-sanctuary">
+                            <option value>All Concerns</option>
+                            <option value="anti-aging">Anti-Aging</option>
+                            <option value="acne">Acne & Blemishes</option>
+                            <option value="color-correction">Color Correction</option>
+                            <option value="hydration">Hydration & Glow</option>
+                            <option value="sensitivity">Sensitive Skin</option>
+                            <option value="maintenance">Maintenance</option>
+                        </select>
+                    </div>
+
+                    <!-- Filter by Time -->
+                    <div>
+                        <label class="block text-sm font-semibold text-text-primary mb-3">Available Time</label>
+                        <select id="time-filter" class="input-sanctuary">
+                            <option value>Any Duration</option>
+                            <option value="30">30 Minutes (Express)</option>
+                            <option value="60">1 Hour</option>
+                            <option value="90">90 Minutes</option>
+                            <option value="120">2 Hours</option>
+                            <option value="180">3+ Hours (Transformation)</option>
+                        </select>
+                    </div>
+
+                    <!-- Filter by Outcome -->
+                    <div>
+                        <label class="block text-sm font-semibold text-text-primary mb-3">Desired Outcome</label>
+                        <select id="outcome-filter" class="input-sanctuary">
+                            <option value>All Outcomes</option>
+                            <option value="natural">Natural Enhancement</option>
+                            <option value="dramatic">Dramatic Change</option>
+                            <option value="maintenance">Regular Maintenance</option>
+                            <option value="corrective">Corrective Treatment</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center mt-6">
+                    <button id="reset-filters" class="text-text-secondary hover:text-accent transition-colors duration-300 flex items-center space-x-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                        <span>Reset Filters</span>
+                    </button>
+                    <div class="text-sm text-text-secondary">
+                        <span id="results-count">12</span> services found
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Facial Therapies -->
+            <div class="mb-20">
+                <div class="text-center mb-12">
+                    <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                        Advanced Facial Therapies
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Where cutting-edge technology meets personalized skincare expertise for transformative results
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- HydraFacial MD -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="hydration,anti-aging" data-time="60" data-outcome="natural">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pexels.com/photos/3985360/pexels-photo-3985360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="HydraFacial MD treatment" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1260&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-accent text-white text-xs font-semibold px-2 py-1 rounded">Most Popular</span>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">HydraFacial MD</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Multi-step treatment combining cleansing, exfoliation, extraction, and hydration with medical-grade serums
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">60 minutes</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Best for:</span>
+                                <span class="font-medium">All skin types</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Downtime:</span>
+                                <span class="font-medium">None</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $180</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.9 (127 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+
+                    <!-- LED Light Therapy -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="acne,anti-aging" data-time="30" data-outcome="natural">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg" alt="LED light therapy treatment" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3985360/pexels-photo-3985360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">LED Light Therapy</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            NASA-developed technology using specific wavelengths to stimulate cellular repair and collagen production
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">30 minutes</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Best for:</span>
+                                <span class="font-medium">Acne, aging</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Downtime:</span>
+                                <span class="font-medium">None</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $85</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.8 (89 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+
+                    <!-- Custom Chemical Peel -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="anti-aging,acne,color-correction" data-time="90" data-outcome="dramatic">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1260&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Chemical peel treatment" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-secondary text-white text-xs font-semibold px-2 py-1 rounded">Advanced</span>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Custom Chemical Peel</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Personalized peel formulation targeting specific skin concerns with professional-grade acids
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">90 minutes</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Best for:</span>
+                                <span class="font-medium">Texture, pigmentation</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Downtime:</span>
+                                <span class="font-medium">3-7 days</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $220</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.9 (156 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hair Services -->
+            <div class="mb-20">
+                <div class="text-center mb-12">
+                    <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                        Transformative Hair Services
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        From precision cuts to color mastery, our consultation-first approach ensures perfect results
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Color Correction -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="color-correction" data-time="180" data-outcome="dramatic">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Hair color correction service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1260&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-error text-white text-xs font-semibold px-2 py-1 rounded">Expert Level</span>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Color Correction</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Expert correction of previous color treatments with advanced techniques and premium products
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">3+ hours</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Consultation:</span>
+                                <span class="font-medium">Required</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Specialist:</span>
+                                <span class="font-medium">Marcus Rodriguez</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $350</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">5.0 (43 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Consultation</a>
+                    </div>
+
+                    <!-- Precision Cutting -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="maintenance" data-time="90" data-outcome="natural">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1260&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Precision hair cutting service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Precision Cutting</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Mathematical precision meets artistic vision for cuts that enhance your natural features
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">90 minutes</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Includes:</span>
+                                <span class="font-medium">Wash & style</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Maintenance:</span>
+                                <span class="font-medium">6-8 weeks</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $120</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.9 (201 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+
+                    <!-- Scalp Wellness -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="sensitivity,maintenance" data-time="60" data-outcome="natural">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_1280.jpg" alt="Scalp wellness treatment" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1260&auto=format&fit=crop'; this.onerror=null;" />
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Scalp Wellness Treatment</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Therapeutic scalp massage with nourishing treatments to promote healthy hair growth
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">60 minutes</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Benefits:</span>
+                                <span class="font-medium">Growth, relaxation</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Frequency:</span>
+                                <span class="font-medium">Monthly</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $95</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.8 (78 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brow & Lash Services -->
+            <div class="mb-20">
+                <div class="text-center mb-12">
+                    <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                        Precision Brow & Lash Artistry
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Mathematical precision meets artistic enhancement for perfectly sculpted features
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Microblading -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="maintenance" data-time="120" data-outcome="natural">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Microblading brow service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-primary text-white text-xs font-semibold px-2 py-1 rounded">Semi-Permanent</span>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Microblading</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Hair-stroke technique creating natural-looking brows that last 12-18 months
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">2 hours</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Touch-up:</span>
+                                <span class="font-medium">6-8 weeks</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Lasts:</span>
+                                <span class="font-medium">12-18 months</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $450</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.9 (92 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Consultation</a>
+                    </div>
+
+                    <!-- Brow Shaping -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="maintenance" data-time="45" data-outcome="natural">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg" alt="Brow shaping service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Precision Brow Shaping</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Expert mapping and shaping using golden ratio principles for your perfect arch
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">45 minutes</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Includes:</span>
+                                <span class="font-medium">Mapping & tinting</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Maintenance:</span>
+                                <span class="font-medium">4-6 weeks</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $85</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.8 (164 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+
+                    <!-- Lash Extensions -->
+                    <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-concern="maintenance" data-time="120" data-outcome="dramatic">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Lash extension service" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-400" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=1260&auto=format&fit=crop'; this.onerror=null;" />
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-3">Luxury Lash Extensions</h3>
+                        <p class="text-text-secondary mb-4 text-sm leading-relaxed">
+                            Individual lash application for natural volume and length that lasts 3-4 weeks
+                        </p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Duration:</span>
+                                <span class="font-medium">2 hours</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Fill-ins:</span>
+                                <span class="font-medium">2-3 weeks</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-text-secondary">Styles:</span>
+                                <span class="font-medium">Natural to dramatic</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-accent font-semibold text-lg">From $180</span>
+                            <div class="flex items-center space-x-1 text-warning">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-xs">4.9 (118 reviews)</span>
+                            </div>
+                        </div>
+                        <a href="book_appointment.html" class="btn-primary w-full text-center">Book Treatment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Insights Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-6">
+                    Expert Insights
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Understanding the science behind our treatments builds trust and ensures optimal results
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Ingredient Spotlight -->
+                <div class="card-sanctuary">
+                    <div class="flex items-start space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">Ingredient Spotlight: Hyaluronic Acid</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                This powerful humectant can hold up to 1,000 times its weight in water, making it essential for deep hydration. Our HydraFacial treatments utilize medical-grade hyaluronic acid to plump and smooth skin instantly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Treatment Science -->
+                <div class="card-sanctuary">
+                    <div class="flex items-start space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">The Science of LED Light Therapy</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Red light (660nm) stimulates collagen production and reduces inflammation, while blue light (415nm) targets acne-causing bacteria. Our NASA-developed technology delivers precise wavelengths for optimal cellular response.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color Theory -->
+                <div class="card-sanctuary">
+                    <div class="flex items-start space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4 4 4 0 004-4V5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">Color Theory & Skin Tone</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Understanding undertones is crucial for perfect color matching. Our colorists analyze your skin's undertones using professional color wheels to create harmonious, flattering results that enhance your natural beauty.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brow Mathematics -->
+                <div class="card-sanctuary">
+                    <div class="flex items-start space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-success-100 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">The Mathematics of Perfect Brows</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Using the golden ratio (1.618:1), we map your brows to create the most flattering arch. The start point aligns with your inner eye corner, the arch peaks above your pupil, and the tail ends at a 45-degree angle from your outer eye corner.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Package Recommendations -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-6">
+                    Curated Treatment Packages
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Thoughtfully designed combinations that maximize results and provide exceptional value
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Glow Up Package -->
+                <div class="card-sanctuary border-2 border-accent-200 relative">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-accent text-white text-sm font-semibold px-4 py-1 rounded-full">Most Popular</span>
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="font-serif text-2xl font-semibold text-text-primary mb-2">The Glow Up</h3>
+                        <p class="text-text-secondary text-sm">Perfect for special events</p>
+                    </div>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">HydraFacial MD Treatment</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Precision Brow Shaping</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">LED Light Therapy</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Complimentary aftercare kit</span>
+                        </div>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-text-secondary text-sm line-through mb-1">Individual: $350</div>
+                        <div class="text-accent text-2xl font-semibold">$280</div>
+                        <div class="text-success text-sm font-medium">Save $70</div>
+                    </div>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Package</a>
+                </div>
+
+                <!-- Maintenance Package -->
+                <div class="card-sanctuary">
+                    <div class="text-center mb-6">
+                        <h3 class="font-serif text-2xl font-semibold text-text-primary mb-2">Monthly Maintenance</h3>
+                        <p class="text-text-secondary text-sm">Keep your look fresh</p>
+                    </div>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Precision Cut & Style</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Brow Touch-up</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Scalp Wellness Treatment</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Priority booking</span>
+                        </div>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-text-secondary text-sm line-through mb-1">Individual: $300</div>
+                        <div class="text-accent text-2xl font-semibold">$240</div>
+                        <div class="text-success text-sm font-medium">Save $60</div>
+                    </div>
+                    <a href="book_appointment.html" class="btn-secondary w-full text-center">Book Package</a>
+                </div>
+
+                <!-- Transformation Package -->
+                <div class="card-sanctuary">
+                    <div class="text-center mb-6">
+                        <h3 class="font-serif text-2xl font-semibold text-text-primary mb-2">Complete Transformation</h3>
+                        <p class="text-text-secondary text-sm">Ultimate makeover experience</p>
+                    </div>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Color Correction Service</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Microblading</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Luxury Lash Extensions</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-success flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm">Professional photoshoot</span>
+                        </div>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-text-secondary text-sm line-through mb-1">Individual: $980</div>
+                        <div class="text-accent text-2xl font-semibold">$780</div>
+                        <div class="text-success text-sm font-medium">Save $200</div>
+                    </div>
+                    <a href="book_appointment.html" class="btn-secondary w-full text-center">Book Package</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery Preview -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-6">
+                    Real Transformations
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    See the confidence-boosting results our clients achieve through our expert treatments
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Before/After 1 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3" alt="HydraFacial transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3985360/pexels-photo-3985360.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1'; this.onerror=null;" />
+                        <div class="absolute top-2 left-2">
+                            <span class="bg-background/90 text-text-primary text-xs font-medium px-2 py-1 rounded">HydraFacial</span>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm">Immediate glow and hydration after single treatment</p>
+                </div>
+
+                <!-- Before/After 2 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1" alt="Microblading transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_800.jpg'; this.onerror=null;" />
+                        <div class="absolute top-2 left-2">
+                            <span class="bg-background/90 text-text-primary text-xs font-medium px-2 py-1 rounded">Microblading</span>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm">Natural-looking brows that frame the face perfectly</p>
+                </div>
+
+                <!-- Before/After 3 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1" alt="Color correction transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 left-2">
+                            <span class="bg-background/90 text-text-primary text-xs font-medium px-2 py-1 rounded">Color Correction</span>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm">Expert correction creating dimensional, healthy color</p>
+                </div>
+
+                <!-- Before/After 4 -->
+                <div class="card-sanctuary">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1" alt="Lash extension transformation" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=800&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 left-2">
+                            <span class="bg-background/90 text-text-primary text-xs font-medium px-2 py-1 rounded">Lash Extensions</span>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm">Dramatic length and volume for effortless glamour</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="transformation_gallery.html" class="btn-primary">View Complete Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-xl text-accent">Luxe Beauty Studio</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where your beauty story deserves expert authorship. Experience the perfect blend of science and artistry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Home</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Services</a></li>
+                        <li><a href="book_appointment.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Book Appointment</a></li>
+                        <li><a href="transformation_gallery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Gallery</a></li>
+                        <li><a href="client_portal.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Facial Therapies</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Brow Artistry</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Color Services</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Wellness Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Contact</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p>123 Beauty Lane<br />Luxury District, NY 10001</p>
+                        <p>(555) 123-LUXE</p>
+                        <p>hello@luxebeautystudio.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300 text-sm">© 2025 Luxe Beauty Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filter functionality
+        const concernFilter = document.getElementById('concern-filter');
+        const timeFilter = document.getElementById('time-filter');
+        const outcomeFilter = document.getElementById('outcome-filter');
+        const resetFilters = document.getElementById('reset-filters');
+        const resultsCount = document.getElementById('results-count');
+        const serviceCards = document.querySelectorAll('.service-card');
+
+        function filterServices() {
+            const concernValue = concernFilter.value;
+            const timeValue = timeFilter.value;
+            const outcomeValue = outcomeFilter.value;
+            let visibleCount = 0;
+
+            serviceCards.forEach(card => {
+                const concerns = card.dataset.concern ? card.dataset.concern.split(',') : [];
+                const time = card.dataset.time;
+                const outcome = card.dataset.outcome;
+
+                let showCard = true;
+
+                // Filter by concern
+                if (concernValue && !concerns.includes(concernValue)) {
+                    showCard = false;
+                }
+
+                // Filter by time
+                if (timeValue && time && parseInt(time) > parseInt(timeValue)) {
+                    showCard = false;
+                }
+
+                // Filter by outcome
+                if (outcomeValue && outcome !== outcomeValue) {
+                    showCard = false;
+                }
+
+                if (showCard) {
+                    card.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            resultsCount.textContent = visibleCount;
+        }
+
+        // Add event listeners
+        concernFilter.addEventListener('change', filterServices);
+        timeFilter.addEventListener('change', filterServices);
+        outcomeFilter.addEventListener('change', filterServices);
+
+        // Reset filters
+        resetFilters.addEventListener('click', function() {
+            concernFilter.value = '';
+            timeFilter.value = '';
+            outcomeFilter.value = '';
+            serviceCards.forEach(card => {
+                card.style.display = 'block';
+            });
+            resultsCount.textContent = serviceCards.length;
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card-sanctuary, section').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

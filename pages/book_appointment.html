@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Your Transformation - Luxe Beauty Studio</title>
+    <meta name="description" content="Book your luxury beauty appointment at Luxe Beauty Studio. Choose from our signature treatments and expert artists for a personalized transformation experience." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fluxebeaut2997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sanctuary border-b border-secondary-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-3">
+                        <svg class="w-10 h-10 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-2xl text-accent">Luxe Beauty Studio</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-accent p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="services_universe.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Services</a>
+                    <a href="transformation_gallery.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Gallery</a>
+                    <a href="client_portal.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Client Portal</a>
+                    <a href="contact_location.html" class="text-text-secondary hover:text-accent transition-colors duration-300">Contact</a>
+                    <a href="book_appointment.html" class="btn-primary w-full text-center">Book Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Booking Hero Section -->
+    <section class="relative pt-32 pb-16 bg-gradient-to-br from-surface to-background overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" fill="currentColor">
+                <defs>
+                    <pattern id="booking-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="1" fill="currentColor"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#booking-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-serif text-4xl md:text-6xl font-semibold text-text-primary mb-6">
+                Book Your <span class="text-gradient-luxury">Transformation</span>
+            </h1>
+            <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                Begin your personalized beauty journey with our expert consultation and treatment selection
+            </p>
+            
+            <!-- Progress Indicator -->
+            <div class="flex justify-center items-center space-x-4 mb-12">
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center text-sm font-semibold">1</div>
+                    <span class="ml-2 text-sm font-medium text-accent">Service Selection</span>
+                </div>
+                <div class="w-8 h-px bg-secondary-200"></div>
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-secondary-200 text-text-secondary rounded-full flex items-center justify-center text-sm font-semibold">2</div>
+                    <span class="ml-2 text-sm text-text-secondary">Artist & Time</span>
+                </div>
+                <div class="w-8 h-px bg-secondary-200"></div>
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-secondary-200 text-text-secondary rounded-full flex items-center justify-center text-sm font-semibold">3</div>
+                    <span class="ml-2 text-sm text-text-secondary">Details & Payment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Selection Section -->
+    <section id="service-selection" class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Recommendation Engine -->
+            <div class="card-sanctuary mb-12 bg-gradient-to-r from-accent-50 to-primary-50 border border-accent-200">
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-2">Personalized Recommendations</h3>
+                        <p class="text-text-secondary mb-4">Based on the season and current beauty trends, we recommend these treatments for optimal results:</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm font-medium">Winter Hydration Facial</span>
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-medium">Brow Refresh</span>
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm font-medium">Stress Relief Treatment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Categories -->
+            <div class="mb-8">
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button class="service-category-btn active" data-category="all">All Services</button>
+                    <button class="service-category-btn" data-category="facial">Facial Therapies</button>
+                    <button class="service-category-btn" data-category="brow">Brow Artistry</button>
+                    <button class="service-category-btn" data-category="color">Color Services</button>
+                    <button class="service-category-btn" data-category="wellness">Wellness Treatments</button>
+                </div>
+            </div>
+
+            <!-- Service Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
+                <!-- Advanced Facial Therapy -->
+                <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-category="facial" data-service="advanced-facial">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pixabay.com/photos/2020/08/18/16/19/facial-5498474_1280.jpg" alt="Advanced facial therapy treatment" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-accent text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Most Popular
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-medium">✨ Includes consultation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Advanced Facial Therapy</h3>
+                        <div class="text-right">
+                            <p class="text-accent font-semibold">From $180</p>
+                            <p class="text-text-secondary text-sm">90 minutes</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                        Customized treatments using cutting-edge technology and premium skincare formulations for radiant, healthy skin.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-success text-sm">Available Today</span>
+                        </div>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            Select Service →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Precision Brow Artistry -->
+                <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-category="brow" data-service="brow-artistry">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Precision brow artistry service" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2020/10/21/18/07/woman-5673857_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-medium">✨ Includes shape consultation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Precision Brow Artistry</h3>
+                        <div class="text-right">
+                            <p class="text-accent font-semibold">From $85</p>
+                            <p class="text-text-secondary text-sm">45 minutes</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                        Expert shaping, tinting, and microblading for perfectly sculpted brows that frame your face beautifully.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-warning text-sm">Limited Slots</span>
+                        </div>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            Select Service →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Transformative Color Services -->
+                <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-category="color" data-service="color-transformation">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Hair color transformation service" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-primary text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Premium
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-medium">✨ Color consultation included</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Transformative Color Services</h3>
+                        <div class="text-right">
+                            <p class="text-accent font-semibold">From $220</p>
+                            <p class="text-text-secondary text-sm">3 hours</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                        From subtle highlights to bold transformations with premium color systems and expert color matching.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-success text-sm">Available This Week</span>
+                        </div>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            Select Service →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Wellness-Focused Treatments -->
+                <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-category="wellness" data-service="wellness-treatment">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pixabay.com/photos/2016/11/08/05/29/massage-1807518_1280.jpg" alt="Wellness spa treatment" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-medium">✨ Aromatherapy included</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Wellness-Focused Treatments</h3>
+                        <div class="text-right">
+                            <p class="text-accent font-semibold">From $150</p>
+                            <p class="text-text-secondary text-sm">75 minutes</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                        Holistic treatments combining beauty with stress relief and mindfulness for complete rejuvenation.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-success text-sm">Available Today</span>
+                        </div>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            Select Service →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Express Treatments -->
+                <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-category="facial" data-service="express-treatment">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Express beauty treatment" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-secondary text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Quick
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-medium">✨ Perfect for lunch breaks</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Express Treatments</h3>
+                        <div class="text-right">
+                            <p class="text-accent font-semibold">From $65</p>
+                            <p class="text-text-secondary text-sm">30 minutes</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                        Quick refresh treatments perfect for busy schedules, including mini facials and brow touch-ups.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-success text-sm">Same Day Available</span>
+                        </div>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            Select Service →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Signature Packages -->
+                <div class="service-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-category="all" data-service="signature-package">
+                    <div class="relative overflow-hidden rounded-lg mb-6">
+                        <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Signature beauty package" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-success text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Best Value
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-text-primary/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-400 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-medium">✨ Save 20% on combined services</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Signature Packages</h3>
+                        <div class="text-right">
+                            <p class="text-accent font-semibold">From $320</p>
+                            <p class="text-text-secondary text-sm">2.5 hours</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                        Complete transformation packages combining multiple services for the ultimate beauty experience.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-warning text-sm">Book 48hrs Ahead</span>
+                        </div>
+                        <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                            Select Service →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist Selection Section -->
+    <section id="artist-selection" class="py-16 bg-surface hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Choose Your Artist
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Select from our team of certified beauty professionals, each with unique specialties and expertise
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Artist 1 - Sarah Chen -->
+                <div class="artist-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-artist="sarah-chen">
+                    <div class="text-center">
+                        <div class="relative w-24 h-24 mx-auto mb-4">
+                            <img src="https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sarah Chen - Master Aesthetician" class="w-full h-full object-cover rounded-full" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c9c1e8b5?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-success rounded-full border-2 border-white flex items-center justify-center">
+                                <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-1">Sarah Chen</h3>
+                        <p class="text-accent font-medium mb-3">Master Aesthetician</p>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Specializing in advanced facial therapies and anti-aging treatments with 12 years of experience
+                        </p>
+                        <div class="flex justify-center space-x-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Certified Dermalogica</span>
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded text-xs">HydraFacial Expert</span>
+                        </div>
+                        <div class="flex items-center justify-center space-x-4 text-sm text-text-secondary mb-4">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-warning mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span>4.9 (127 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-success text-sm font-medium mb-2">Available Today</p>
+                            <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                                View Schedule →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist 2 - Marcus Rodriguez -->
+                <div class="artist-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-artist="marcus-rodriguez">
+                    <div class="text-center">
+                        <div class="relative w-24 h-24 mx-auto mb-4">
+                            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Marcus Rodriguez - Color Specialist" class="w-full h-full object-cover rounded-full" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-success rounded-full border-2 border-white flex items-center justify-center">
+                                <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-1">Marcus Rodriguez</h3>
+                        <p class="text-accent font-medium mb-3">Color Specialist</p>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Award-winning colorist known for creating stunning transformations and natural-looking highlights
+                        </p>
+                        <div class="flex justify-center space-x-2 mb-4">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Redken Certified</span>
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded text-xs">Balayage Expert</span>
+                        </div>
+                        <div class="flex items-center justify-center space-x-4 text-sm text-text-secondary mb-4">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-warning mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span>4.8 (94 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-warning text-sm font-medium mb-2">Next Available: Tomorrow</p>
+                            <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                                View Schedule →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist 3 - Emma Thompson -->
+                <div class="artist-card card-sanctuary hover:shadow-sanctuary-hover transition-all duration-400 cursor-pointer" data-artist="emma-thompson">
+                    <div class="text-center">
+                        <div class="relative w-24 h-24 mx-auto mb-4">
+                            <img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Emma Thompson - Brow Artist" class="w-full h-full object-cover rounded-full" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-success rounded-full border-2 border-white flex items-center justify-center">
+                                <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-1">Emma Thompson</h3>
+                        <p class="text-accent font-medium mb-3">Brow Artist</p>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Precision brow specialist with expertise in microblading, shaping, and natural enhancement techniques
+                        </p>
+                        <div class="flex justify-center space-x-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Microblading Certified</span>
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded text-xs">Brow Mapping</span>
+                        </div>
+                        <div class="flex items-center justify-center space-x-4 text-sm text-text-secondary mb-4">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-warning mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span>5.0 (156 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-success text-sm font-medium mb-2">Available Today</p>
+                            <button class="text-accent hover:text-accent-700 font-medium text-sm transition-colors duration-300">
+                                View Schedule →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Calendar Section -->
+            <div class="mt-12 card-sanctuary" id="calendar-section">
+                <h3 class="font-serif text-2xl font-semibold text-text-primary mb-6 text-center">Select Date & Time</h3>
+                
+                <!-- Calendar Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Calendar -->
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h4 class="font-semibold text-text-primary">August 2025</h4>
+                            <div class="flex space-x-2">
+                                <button class="p-2 hover:bg-secondary-100 rounded-lg transition-colors duration-300">
+                                    <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 hover:bg-secondary-100 rounded-lg transition-colors duration-300">
+                                    <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-7 gap-1 mb-2">
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Sun</div>
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Mon</div>
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Tue</div>
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Wed</div>
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Thu</div>
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Fri</div>
+                            <div class="text-center text-sm font-medium text-text-secondary p-2">Sat</div>
+                        </div>
+                        
+                        <div class="grid grid-cols-7 gap-1">
+                            <!-- Calendar days -->
+                            <button class="p-2 text-sm text-text-secondary hover:bg-secondary-100 rounded-lg transition-colors duration-300">25</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300 bg-accent text-white">26</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">27</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">28</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">29</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">30</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">31</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">1</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">2</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">3</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">4</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">5</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">6</button>
+                            <button class="p-2 text-sm text-text-primary hover:bg-secondary-100 rounded-lg transition-colors duration-300">7</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Time Slots -->
+                    <div>
+                        <h4 class="font-semibold text-text-primary mb-4">Available Times - August 26, 2025</h4>
+                        <div class="grid grid-cols-2 gap-3">
+                            <button class="time-slot p-3 border border-secondary-200 rounded-lg text-sm font-medium text-text-primary hover:border-accent hover:bg-accent-50 transition-all duration-300">
+                                9:00 AM
+                            </button>
+                            <button class="time-slot p-3 border border-secondary-200 rounded-lg text-sm font-medium text-text-primary hover:border-accent hover:bg-accent-50 transition-all duration-300">
+                                10:30 AM
+                            </button>
+                            <button class="time-slot p-3 border border-secondary-200 rounded-lg text-sm font-medium text-text-primary hover:border-accent hover:bg-accent-50 transition-all duration-300">
+                                12:00 PM
+                            </button>
+                            <button class="time-slot p-3 border border-secondary-200 rounded-lg text-sm font-medium text-text-primary hover:border-accent hover:bg-accent-50 transition-all duration-300">
+                                1:30 PM
+                            </button>
+                            <button class="time-slot p-3 border border-secondary-200 rounded-lg text-sm font-medium text-text-primary hover:border-accent hover:bg-accent-50 transition-all duration-300">
+                                3:00 PM
+                            </button>
+                            <button class="time-slot p-3 border border-secondary-200 rounded-lg text-sm font-medium text-text-primary hover:border-accent hover:bg-accent-50 transition-all duration-300">
+                                4:30 PM
+                            </button>
+                        </div>
+                        
+                        <div class="mt-6 p-4 bg-accent-50 rounded-lg border border-accent-200">
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-accent mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                                </svg>
+                                <div>
+                                    <p class="text-sm font-medium text-accent mb-1">Premium Time Slots</p>
+                                    <p class="text-xs text-text-secondary">Morning appointments (9:00-11:00 AM) include complimentary consultation and are perfect for special events.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Details & Payment Section -->
+    <section id="client-details" class="py-16 bg-background hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Complete Your Booking
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Just a few more details to secure your transformation appointment
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Client Information Form -->
+                <div class="lg:col-span-2">
+                    <div class="card-sanctuary">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-6">Client Information</h3>
+                        
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-2">First Name *</label>
+                                    <input type="text" class="input-sanctuary" placeholder="Enter your first name" required />
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-2">Last Name *</label>
+                                    <input type="text" class="input-sanctuary" placeholder="Enter your last name" required />
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-2">Email Address *</label>
+                                    <input type="email" class="input-sanctuary" placeholder="your.email@example.com" required />
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-2">Phone Number *</label>
+                                    <input type="tel" class="input-sanctuary" placeholder="(555) 123-4567" required />
+                                </div>
+                            </div>
+
+                            <!-- Beauty Consultation Questionnaire -->
+                            <div class="border-t border-secondary-200 pt-6">
+                                <h4 class="font-semibold text-text-primary mb-4">Beauty Consultation</h4>
+                                
+                                <div class="space-y-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-text-primary mb-2">Primary Skin Concerns</label>
+                                        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                                <span class="ml-2 text-sm text-text-secondary">Acne</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                                <span class="ml-2 text-sm text-text-secondary">Aging</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                                <span class="ml-2 text-sm text-text-secondary">Dryness</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                                <span class="ml-2 text-sm text-text-secondary">Sensitivity</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                                <span class="ml-2 text-sm text-text-secondary">Pigmentation</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                                <span class="ml-2 text-sm text-text-secondary">Pores</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-text-primary mb-2">Known Allergies or Sensitivities</label>
+                                        <textarea class="input-sanctuary" rows="3" placeholder="Please list any known allergies or skin sensitivities..."></textarea>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-text-primary mb-2">Beauty Goals for This Visit</label>
+                                        <textarea class="input-sanctuary" rows="3" placeholder="What would you like to achieve from your treatment?"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Service Customization -->
+                            <div class="border-t border-secondary-200 pt-6">
+                                <h4 class="font-semibold text-text-primary mb-4">Enhance Your Experience</h4>
+                                
+                                <div class="space-y-3">
+                                    <label class="flex items-center justify-between p-3 border border-secondary-200 rounded-lg hover:border-accent transition-colors duration-300">
+                                        <div class="flex items-center">
+                                            <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                            <div class="ml-3">
+                                                <span class="text-sm font-medium text-text-primary">Aromatherapy Enhancement</span>
+                                                <p class="text-xs text-text-secondary">Custom essential oil blend for relaxation</p>
+                                            </div>
+                                        </div>
+                                        <span class="text-sm font-semibold text-accent">+$25</span>
+                                    </label>
+                                    
+                                    <label class="flex items-center justify-between p-3 border border-secondary-200 rounded-lg hover:border-accent transition-colors duration-300">
+                                        <div class="flex items-center">
+                                            <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                            <div class="ml-3">
+                                                <span class="text-sm font-medium text-text-primary">Extended Consultation</span>
+                                                <p class="text-xs text-text-secondary">Additional 15 minutes for detailed skin analysis</p>
+                                            </div>
+                                        </div>
+                                        <span class="text-sm font-semibold text-accent">+$35</span>
+                                    </label>
+                                    
+                                    <label class="flex items-center justify-between p-3 border border-secondary-200 rounded-lg hover:border-accent transition-colors duration-300">
+                                        <div class="flex items-center">
+                                            <input type="checkbox" class="rounded border-secondary-300 text-accent focus:ring-accent focus:ring-offset-0" />
+                                            <div class="ml-3">
+                                                <span class="text-sm font-medium text-text-primary">Take-Home Care Kit</span>
+                                                <p class="text-xs text-text-secondary">Curated products to maintain your results</p>
+                                            </div>
+                                        </div>
+                                        <span class="text-sm font-semibold text-accent">+$85</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Booking Summary -->
+                <div class="lg:col-span-1">
+                    <div class="card-sanctuary sticky top-24">
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-6">Booking Summary</h3>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="font-medium text-text-primary">Advanced Facial Therapy</p>
+                                    <p class="text-sm text-text-secondary">90 minutes</p>
+                                </div>
+                                <p class="font-semibold text-text-primary">$180</p>
+                            </div>
+                            
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="font-medium text-text-primary">Sarah Chen</p>
+                                    <p class="text-sm text-text-secondary">Master Aesthetician</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="font-medium text-text-primary">August 26, 2025</p>
+                                    <p class="text-sm text-text-secondary">9:00 AM - 10:30 AM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-secondary-200 pt-4 mb-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-text-secondary">Service</span>
+                                <span class="text-text-primary">$180.00</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-text-secondary">Enhancements</span>
+                                <span class="text-text-primary">$0.00</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-text-secondary">Tax</span>
+                                <span class="text-text-primary">$14.40</span>
+                            </div>
+                            <div class="border-t border-secondary-200 pt-2 mt-2">
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold text-text-primary">Total</span>
+                                    <span class="font-semibold text-accent text-lg">$194.40</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-3 mb-6">
+                            <div class="p-3 bg-accent-50 rounded-lg border border-accent-200">
+                                <p class="text-sm font-medium text-accent mb-1">Booking Deposit Required</p>
+                                <p class="text-xs text-text-secondary">$50 deposit to secure your appointment. Remaining balance due at visit.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Payment Method -->
+                        <div class="mb-6">
+                            <h4 class="font-semibold text-text-primary mb-3">Payment Method</h4>
+                            <div class="space-y-2">
+                                <label class="flex items-center p-3 border border-secondary-200 rounded-lg hover:border-accent transition-colors duration-300">
+                                    <input type="radio" name="payment" value="card" class="text-accent focus:ring-accent focus:ring-offset-0" checked />
+                                    <span class="ml-3 text-sm font-medium text-text-primary">Credit/Debit Card</span>
+                                </label>
+                                <label class="flex items-center p-3 border border-secondary-200 rounded-lg hover:border-accent transition-colors duration-300">
+                                    <input type="radio" name="payment" value="paypal" class="text-accent focus:ring-accent focus:ring-offset-0" />
+                                    <span class="ml-3 text-sm font-medium text-text-primary">PayPal</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-primary w-full mb-4">
+                            Confirm Booking - $50 Deposit
+                        </button>
+                        
+                        <p class="text-xs text-text-secondary text-center">
+                            By booking, you agree to our <a href="javascript:void(0)" class="text-accent hover:underline">cancellation policy</a> and <a href="javascript:void(0)" class="text-accent hover:underline">terms of service</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preparation Instructions -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold text-text-primary mb-4">
+                    Prepare for Your Visit
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Everything you need to know for the perfect beauty experience
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Before Your Appointment -->
+                <div class="card-sanctuary">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-accent-100 rounded-full flex items-center justify-center mr-3">
+                            <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">Before Your Appointment</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm text-text-secondary">
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Arrive 15 minutes early for check-in and consultation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Remove makeup and contact lenses before facial treatments</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Avoid sun exposure and tanning 48 hours prior</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Inform us of any new medications or skin changes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Wear comfortable clothing you don't mind getting product on</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- What to Expect -->
+                <div class="card-sanctuary">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-secondary-100 rounded-full flex items-center justify-center mr-3">
+                            <svg class="w-5 h-5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary">What to Expect</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm text-text-secondary">
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Detailed skin analysis and personalized treatment plan</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Relaxing atmosphere with soothing music and aromatherapy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Professional-grade products tailored to your skin type</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Post-treatment care instructions and product recommendations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span>Follow-up appointment scheduling for optimal results</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Location & Parking -->
+            <div class="mt-8 card-sanctuary">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-4">Studio Location</h3>
+                        <div class="space-y-3 text-sm text-text-secondary">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <div>
+                                    <p class="font-medium text-text-primary">123 Beauty Lane</p>
+                                    <p>Luxury District, NY 10001</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                                <div>
+                                    <p class="font-medium text-text-primary">(555) 123-LUXE</p>
+                                    <p>Call for directions or questions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold text-text-primary mb-4">Parking & Access</h3>
+                        <div class="space-y-3 text-sm text-text-secondary">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-secondary mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                </svg>
+                                <span>Complimentary valet parking available</span>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-secondary mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                                </svg>
+                                <span>Secure building with elevator access</span>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-secondary mt-0.5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
+                                <span>Wheelchair accessible with ADA compliance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C11.163 2 4 9.163 4 18c0 8.837 7.163 16 16 16s16-7.163 16-16C36 9.163 28.837 2 20 2zm0 28c-6.627 0-12-5.373-12-12S13.373 6 20 6s12 5.373 12 12-5.373 12-12 12z"/>
+                            <circle cx="20" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 15l3 3 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="font-accent text-xl text-accent">Luxe Beauty Studio</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where your beauty story deserves expert authorship. Experience the perfect blend of science and artistry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Home</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Services</a></li>
+                        <li><a href="book_appointment.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Book Appointment</a></li>
+                        <li><a href="transformation_gallery.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Gallery</a></li>
+                        <li><a href="client_portal.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Facial Therapies</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Brow Artistry</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Color Services</a></li>
+                        <li><a href="services_universe.html" class="text-gray-300 hover:text-accent transition-colors duration-300">Wellness Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Contact</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p>123 Beauty Lane<br />Luxury District, NY 10001</p>
+                        <p>(555) 123-LUXE</p>
+                        <p>hello@luxebeautystudio.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300 text-sm">© 2025 Luxe Beauty Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Service category filtering
+        const categoryButtons = document.querySelectorAll('.service-category-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+
+        categoryButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const category = this.dataset.category;
+                
+                // Update active button
+                categoryButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter service cards
+                serviceCards.forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Service selection
+        const serviceCards2 = document.querySelectorAll('.service-card');
+        let selectedService = null;
+
+        serviceCards2.forEach(card => {
+            card.addEventListener('click', function() {
+                selectedService = this.dataset.service;
+                
+                // Update progress indicator
+                updateProgressStep(2);
+                
+                // Show artist selection
+                document.getElementById('service-selection').classList.add('hidden');
+                document.getElementById('artist-selection').classList.remove('hidden');
+                
+                // Scroll to artist selection
+                document.getElementById('artist-selection').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Artist selection
+        const artistCards = document.querySelectorAll('.artist-card');
+        let selectedArtist = null;
+
+        artistCards.forEach(card => {
+            card.addEventListener('click', function() {
+                selectedArtist = this.dataset.artist;
+                
+                // Update visual selection
+                artistCards.forEach(c => c.classList.remove('ring-2', 'ring-accent'));
+                this.classList.add('ring-2', 'ring-accent');
+                
+                // Show calendar
+                document.getElementById('calendar-section').style.display = 'block';
+            });
+        });
+
+        // Time slot selection
+        const timeSlots = document.querySelectorAll('.time-slot');
+        let selectedTime = null;
+
+        timeSlots.forEach(slot => {
+            slot.addEventListener('click', function() {
+                selectedTime = this.textContent.trim();
+                
+                // Update visual selection
+                timeSlots.forEach(s => s.classList.remove('bg-accent', 'text-white', 'border-accent'));
+                this.classList.add('bg-accent', 'text-white', 'border-accent');
+                
+                // Show next step button
+                if (!document.getElementById('next-step-btn')) {
+                    const nextBtn = document.createElement('button');
+                    nextBtn.id = 'next-step-btn';
+                    nextBtn.className = 'btn-primary w-full mt-6';
+                    nextBtn.textContent = 'Continue to Details';
+                    nextBtn.addEventListener('click', function() {
+                        // Update progress indicator
+                        updateProgressStep(3);
+                        
+                        // Show client details
+                        document.getElementById('artist-selection').classList.add('hidden');
+                        document.getElementById('client-details').classList.remove('hidden');
+                        
+                        // Scroll to client details
+                        document.getElementById('client-details').scrollIntoView({ behavior: 'smooth' });
+                    });
+                    
+                    document.getElementById('calendar-section').appendChild(nextBtn);
+                }
+            });
+        });
+
+        // Progress indicator update
+        function updateProgressStep(step) {
+            const steps = document.querySelectorAll('.flex.items-center');
+            
+            steps.forEach((stepEl, index) => {
+                const circle = stepEl.querySelector('div');
+                const text = stepEl.querySelector('span');
+                
+                if (index + 1 <= step) {
+                    circle.classList.remove('bg-secondary-200', 'text-text-secondary');
+                    circle.classList.add('bg-accent', 'text-white');
+                    text.classList.remove('text-text-secondary');
+                    text.classList.add('text-accent');
+                } else {
+                    circle.classList.remove('bg-accent', 'text-white');
+                    circle.classList.add('bg-secondary-200', 'text-text-secondary');
+                    text.classList.remove('text-accent');
+                    text.classList.add('text-text-secondary');
+                }
+            });
+        }
+
+        // Form validation and enhancement calculation
+        const enhancementCheckboxes = document.querySelectorAll('input[type="checkbox"]');
+        let totalEnhancements = 0;
+
+        enhancementCheckboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const priceText = this.closest('label').querySelector('span:last-child').textContent;
+                const price = parseInt(priceText.replace(/[^0-9]/g, ''));
+                
+                if (this.checked) {
+                    totalEnhancements += price;
+                } else {
+                    totalEnhancements -= price;
+                }
+                
+                // Update summary
+                updateBookingSummary();
+            });
+        });
+
+        function updateBookingSummary() {
+            const enhancementsEl = document.querySelector('.flex.justify-between.items-center:nth-child(2) span:last-child');
+            const totalEl = document.querySelector('.border-t .flex.justify-between.items-center span:last-child');
+            
+            if (enhancementsEl && totalEl) {
+                enhancementsEl.textContent = `$${totalEnhancements}.00`;
+                const basePrice = 180;
+                const tax = (basePrice + totalEnhancements) * 0.08;
+                const total = basePrice + totalEnhancements + tax;
+                totalEl.textContent = `$${total.toFixed(2)}`;
+            }
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+    <style>
+        .service-category-btn {
+            @apply px-4 py-2 rounded-full border border-secondary-200 text-text-secondary hover:border-accent hover:text-accent transition-all duration-300;
+        }
+        
+        .service-category-btn.active {
+            @apply bg-accent text-white border-accent;
+        }
+        
+        .time-slot:hover {
+            @apply border-accent bg-accent-50;
+        }
+        
+        .time-slot.selected {
+            @apply bg-accent text-white border-accent;
+        }
+    </style>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

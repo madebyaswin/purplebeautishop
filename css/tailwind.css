@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #D4AF8C; /* warm-champagne */
+  --color-primary-50: #FAF7F3; /* warm-champagne-50 */
+  --color-primary-100: #F2EBE1; /* warm-champagne-100 */
+  --color-primary-200: #E8D7C3; /* warm-champagne-200 */
+  --color-primary-300: #DEC3A5; /* warm-champagne-300 */
+  --color-primary-400: #D4AF8C; /* warm-champagne-400 */
+  --color-primary-500: #C49B73; /* warm-champagne-500 */
+  --color-primary-600: #B4875A; /* warm-champagne-600 */
+  --color-primary-700: #9A7349; /* warm-champagne-700 */
+  --color-primary-800: #805F38; /* warm-champagne-800 */
+  --color-primary-900: #664B27; /* warm-champagne-900 */
+
+  /* Secondary Colors */
+  --color-secondary: #8B9A8C; /* sage-green */
+  --color-secondary-50: #F4F6F4; /* sage-green-50 */
+  --color-secondary-100: #E8ECE9; /* sage-green-100 */
+  --color-secondary-200: #D1D9D2; /* sage-green-200 */
+  --color-secondary-300: #BAC6BC; /* sage-green-300 */
+  --color-secondary-400: #A3B3A5; /* sage-green-400 */
+  --color-secondary-500: #8B9A8C; /* sage-green-500 */
+  --color-secondary-600: #7A8A7B; /* sage-green-600 */
+  --color-secondary-700: #69796A; /* sage-green-700 */
+  --color-secondary-800: #586859; /* sage-green-800 */
+  --color-secondary-900: #475748; /* sage-green-900 */
+
+  /* Accent Colors */
+  --color-accent: #B8860B; /* rose-gold */
+  --color-accent-50: #FDF9F0; /* rose-gold-50 */
+  --color-accent-100: #FAF2E1; /* rose-gold-100 */
+  --color-accent-200: #F5E5C3; /* rose-gold-200 */
+  --color-accent-300: #F0D8A5; /* rose-gold-300 */
+  --color-accent-400: #EBCB87; /* rose-gold-400 */
+  --color-accent-500: #D4B76A; /* rose-gold-500 */
+  --color-accent-600: #B8860B; /* rose-gold-600 */
+  --color-accent-700: #9C7209; /* rose-gold-700 */
+  --color-accent-800: #805E07; /* rose-gold-800 */
+  --color-accent-900: #644A05; /* rose-gold-900 */
+
+  /* Background Colors */
+  --color-background: #FDFCFA; /* warm-white */
+  --color-surface: #F7F5F2; /* subtle-depth */
+
+  /* Text Colors */
+  --color-text-primary: #2C2C2C; /* rich-charcoal */
+  --color-text-secondary: #6B6B6B; /* clear-hierarchy */
+
+  /* Status Colors */
+  --color-success: #7A9471; /* natural-green */
+  --color-success-50: #F3F6F2; /* natural-green-50 */
+  --color-success-100: #E7EDE5; /* natural-green-100 */
+  --color-success-200: #CFDBCB; /* natural-green-200 */
+  --color-success-300: #B7C9B1; /* natural-green-300 */
+  --color-success-400: #9FB797; /* natural-green-400 */
+  --color-success-500: #87A57D; /* natural-green-500 */
+  --color-success-600: #7A9471; /* natural-green-600 */
+  --color-success-700: #6D8365; /* natural-green-700 */
+  --color-success-800: #607259; /* natural-green-800 */
+  --color-success-900: #53614D; /* natural-green-900 */
+
+  --color-warning: #C49B61; /* warm-amber */
+  --color-warning-50: #FBF7F1; /* warm-amber-50 */
+  --color-warning-100: #F7EFE3; /* warm-amber-100 */
+  --color-warning-200: #EFDFC7; /* warm-amber-200 */
+  --color-warning-300: #E7CFAB; /* warm-amber-300 */
+  --color-warning-400: #DFBF8F; /* warm-amber-400 */
+  --color-warning-500: #D7AF73; /* warm-amber-500 */
+  --color-warning-600: #C49B61; /* warm-amber-600 */
+  --color-warning-700: #B1874F; /* warm-amber-700 */
+  --color-warning-800: #9E733D; /* warm-amber-800 */
+  --color-warning-900: #8B5F2B; /* warm-amber-900 */
+
+  --color-error: #A67C7C; /* muted-rose */
+  --color-error-50: #F6F2F2; /* muted-rose-50 */
+  --color-error-100: #EDE5E5; /* muted-rose-100 */
+  --color-error-200: #DBCBCB; /* muted-rose-200 */
+  --color-error-300: #C9B1B1; /* muted-rose-300 */
+  --color-error-400: #B79797; /* muted-rose-400 */
+  --color-error-500: #A67C7C; /* muted-rose-500 */
+  --color-error-600: #956F6F; /* muted-rose-600 */
+  --color-error-700: #846262; /* muted-rose-700 */
+  --color-error-800: #735555; /* muted-rose-800 */
+  --color-error-900: #624848; /* muted-rose-900 */
+
+  /* Shadows */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.06);
+  --shadow-gentle: 0 1px 6px rgba(0, 0, 0, 0.04);
+
+  /* Animation Timing */
+  --timing-micro: 300ms;
+  --timing-reveal: 400ms;
+  --easing-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .font-accent {
+    font-family: 'Italiana', cursive;
+  }
+}
+
+@layer components {
+.btn-primary  {
+    @apply bg-accent text-white font-semibold px-6 py-3 rounded-lg transition-all duration-300 hover:bg-accent-700;
+  }
+.btn-secondary  {
+    @apply bg-secondary text-white font-semibold px-6 py-3 rounded-lg transition-all duration-300 hover:bg-secondary-700;
+  }
+.card-sanctuary  {
+    @apply bg-surface rounded-xl p-6 transition-all duration-300;
+  }
+
+  .text-gradient-luxury {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+
+  .border-soft {
+    @apply border border-secondary-200;
+  }
+
+  .input-sanctuary {
+    @apply w-full px-4 py-3 border border-secondary-200 rounded-lg bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-300 outline-none;
+  }
+}
+
+@layer utilities {
+  .animation-gentle {
+    animation-timing-function: var(--easing-smooth);
+    animation-duration: var(--timing-reveal);
+  }
+
+  .transition-micro {
+    transition-duration: var(--timing-micro);
+    transition-timing-function: ease-out;
+  }
+
+  .shadow-sanctuary {
+    box-shadow: var(--shadow-subtle);
+  }
+
+  .shadow-sanctuary-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-sanctuary-gentle {
+    box-shadow: var(--shadow-gentle);
+  }
+}
